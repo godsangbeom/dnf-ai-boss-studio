@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "name": "갈라지는 충격파",
+  "attacks": [
+    {"type":"circle","x":400,"y":360,"radius":100,"startMs":0,"warningMs":1100,"durationMs":500,"damage":20},
+    {"type":"line","x":0,"y":360,"width":80,"length":800,"direction":0,"startMs":200,"warningMs":900,"durationMs":700,"damage":15}
+  ]
+}

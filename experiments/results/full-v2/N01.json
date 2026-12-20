@@ -1,0 +1,5712 @@
+{
+  "id": "N01",
+  "difficulty": "normal",
+  "group": "general",
+  "D": {
+    "state": "SUCCESS",
+    "reason": "PASS",
+    "status": "PASS",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "sequence",
+        "attacks": [
+          {
+            "type": "circle",
+            "radius": 90
+          },
+          {
+            "type": "donut",
+            "innerRadius": 140
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": []
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "FAIL",
+      "elapsedMs": 2338.1,
+      "tokens": {
+        "input_tokens": 1404,
+        "output_tokens": 103,
+        "total_tokens": 1507
+      },
+      "validationMs": 76.38,
+      "attempt": 0
+    },
+    "difficulty": "normal",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "반경 원과 도넛 순차 공격",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 900,
+          "durationMs": 2100,
+          "damage": 40,
+          "x": 400,
+          "y": 130,
+          "radius": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 3000,
+          "warningMs": 700,
+          "durationMs": 2000,
+          "damage": 60,
+          "x": 400,
+          "y": 130,
+          "radius": 180,
+          "innerRadius": 140
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "반경 원과 도넛 순차 공격",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 900,
+          "durationMs": 2100,
+          "damage": 35,
+          "x": 400,
+          "y": 130,
+          "radius": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 3000,
+          "warningMs": 700,
+          "durationMs": 2000,
+          "damage": 35,
+          "x": 400,
+          "y": 130,
+          "radius": 180,
+          "innerRadius": 140
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 1,
+    "llmCalls": 2,
+    "elapsedMs": 7928.95,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "반경 원과 도넛 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 2100,
+              "damage": 40,
+              "x": 400,
+              "y": 130,
+              "radius": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 3000,
+              "warningMs": 700,
+              "durationMs": 2000,
+              "damage": 60,
+              "x": 400,
+              "y": 130,
+              "radius": 180,
+              "innerRadius": 140
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "normal",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 900,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 35 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 3700,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 35 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.259391771019678
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.29874776386404295
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.33989266547406083
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.38461538461538464
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.4329159212880143
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.4847942754919499
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.5402504472271914
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.6010733452593918
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.667262969588551
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.738819320214669
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.817531305903399
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.8658318425760286
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9490161001788909
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9767441860465116
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9937388193202147
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4510,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4620,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4730,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4840,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4950,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5060,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5170,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5280,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5390,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5500,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5610,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5700,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.870304114490161
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4290,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4400,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4510,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4620,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4730,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4840,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4950,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5060,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5170,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5280,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5390,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5500,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5610,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5700,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 76.38
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2259.55,
+        "tokens": {
+          "input_tokens": 1404,
+          "output_tokens": 103,
+          "total_tokens": 1507
+        },
+        "validationMs": 76.38,
+        "cumulativeMs": 2338.1,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL",
+        "search": {
+          "state": "NO_FEASIBLE_CANDIDATE",
+          "tested": 24,
+          "passed": 0,
+          "timeLimited": false,
+          "elapsedMs": 2281.43,
+          "best": [
+            {
+              "pattern": {
+                "version": 1,
+                "name": "반경 원과 도넛 순차 공격",
+                "attacks": [
+                  {
+                    "type": "circle",
+                    "startMs": 0,
+                    "warningMs": 900,
+                    "durationMs": 2100,
+                    "damage": 40,
+                    "x": 400,
+                    "y": 130,
+                    "radius": 90
+                  },
+                  {
+                    "type": "donut",
+                    "startMs": 3110,
+                    "warningMs": 700,
+                    "durationMs": 2000,
+                    "damage": 60,
+                    "x": 400,
+                    "y": 130,
+                    "radius": 180,
+                    "innerRadius": 140
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 2,
+                  "field": "startMs",
+                  "before": 3000,
+                  "after": 3110
+                }
+              ],
+              "cost": 0.03537,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [
+                "DAMAGE",
+                "DAMAGE"
+              ],
+              "last": {
+                "timeMs": 5810,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.870304114490161
+              }
+            },
+            {
+              "pattern": {
+                "version": 1,
+                "name": "반경 원과 도넛 순차 공격",
+                "attacks": [
+                  {
+                    "type": "circle",
+                    "startMs": 0,
+                    "warningMs": 1010,
+                    "durationMs": 2100,
+                    "damage": 40,
+                    "x": 400,
+                    "y": 130,
+                    "radius": 90
+                  },
+                  {
+                    "type": "donut",
+                    "startMs": 3000,
+                    "warningMs": 700,
+                    "durationMs": 2000,
+                    "damage": 60,
+                    "x": 400,
+                    "y": 130,
+                    "radius": 180,
+                    "innerRadius": 140
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 1,
+                  "field": "warningMs",
+                  "before": 900,
+                  "after": 1010
+                }
+              ],
+              "cost": 0.108911,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [
+                "DAMAGE",
+                "DAMAGE"
+              ],
+              "last": {
+                "timeMs": 5700,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.870304114490161
+              }
+            },
+            {
+              "pattern": {
+                "version": 1,
+                "name": "반경 원과 도넛 순차 공격",
+                "attacks": [
+                  {
+                    "type": "circle",
+                    "startMs": 0,
+                    "warningMs": 900,
+                    "durationMs": 2100,
+                    "damage": 40,
+                    "x": 400,
+                    "y": 130,
+                    "radius": 90
+                  },
+                  {
+                    "type": "donut",
+                    "startMs": 3440,
+                    "warningMs": 700,
+                    "durationMs": 2000,
+                    "damage": 60,
+                    "x": 400,
+                    "y": 130,
+                    "radius": 180,
+                    "innerRadius": 140
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 2,
+                  "field": "startMs",
+                  "before": 3000,
+                  "after": 3440
+                }
+              ],
+              "cost": 0.127907,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [
+                "DAMAGE",
+                "DAMAGE"
+              ],
+              "last": {
+                "timeMs": 6140,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.870304114490161
+              }
+            }
+          ]
+        },
+        "cumulativeMsWithSearch": 4624.09
+      },
+      {
+        "attempt": 1,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "반경 원과 도넛 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 2100,
+              "damage": 40,
+              "x": 400,
+              "y": 130,
+              "radius": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 3000,
+              "warningMs": 700,
+              "durationMs": 2000,
+              "damage": 60,
+              "x": 400,
+              "y": 130,
+              "radius": 180,
+              "innerRadius": 140
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "반경 원과 도넛 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 2100,
+              "damage": 35,
+              "x": 400,
+              "y": 130,
+              "radius": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 3000,
+              "warningMs": 700,
+              "durationMs": 2000,
+              "damage": 35,
+              "x": 400,
+              "y": 130,
+              "radius": 180,
+              "innerRadius": 140
+            }
+          ]
+        },
+        "validation": {
+          "status": "PASS",
+          "difficulty": "normal",
+          "static": {
+            "status": "PASS",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [],
+          "issues": [],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.259391771019678
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.29874776386404295
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.33989266547406083
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.38461538461538464
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.4329159212880143
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.4847942754919499
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.5402504472271914
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.6010733452593918
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.667262969588551
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.738819320214669
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.817531305903399
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.8658318425760286
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9490161001788909
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9767441860465116
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9937388193202147
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4510,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4620,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4730,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4840,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4950,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5060,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5170,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5280,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5390,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5500,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5610,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5700,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.870304114490161
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4290,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4400,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4510,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4620,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4730,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4840,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4950,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5060,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5170,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5280,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5390,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5500,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5610,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5700,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 110.492
+        },
+        "changes": [
+          {
+            "attackId": 1,
+            "field": "damage",
+            "before": 40,
+            "after": 35
+          },
+          {
+            "attackId": 2,
+            "field": "damage",
+            "before": 60,
+            "after": 35
+          }
+        ],
+        "explanation": "두 공격의 피해량을 40에서 35로 줄여 단일 피해 제한을 준수하고,\n시간 순서와 위치, 반경 및 내부 반경은 유지하여 순차 공격 구조를 그대로 보존했습니다.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "circle": 1,
+              "donut": 1
+            },
+            "damage": 100,
+            "durationMs": 5700
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "circle": 1,
+              "donut": 1
+            },
+            "damage": 70,
+            "durationMs": 5700
+          },
+          "delta": {
+            "count": 0,
+            "damage": -30,
+            "durationMs": 0,
+            "types": {
+              "circle": 0,
+              "donut": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 3186.63,
+        "tokens": {
+          "input_tokens": 4610,
+          "output_tokens": 159,
+          "total_tokens": 4769
+        },
+        "validationMs": 110.492,
+        "cumulativeMs": 7923.79,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "PASS"
+      }
+    ]
+  },
+  "A": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "반경 원과 도넛 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 2100,
+              "damage": 40,
+              "x": 400,
+              "y": 130,
+              "radius": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 3000,
+              "warningMs": 700,
+              "durationMs": 2000,
+              "damage": 60,
+              "x": 400,
+              "y": 130,
+              "radius": 180,
+              "innerRadius": 140
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "normal",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 900,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 35 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 3700,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 35 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.259391771019678
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.29874776386404295
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.33989266547406083
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.38461538461538464
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.4329159212880143
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.4847942754919499
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.5402504472271914
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.6010733452593918
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.667262969588551
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.738819320214669
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.817531305903399
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.8658318425760286
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9490161001788909
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9767441860465116
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9937388193202147
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4510,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4620,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4730,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4840,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4950,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5060,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5170,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5280,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5390,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5500,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5610,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5700,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.870304114490161
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4290,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4400,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4510,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4620,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4730,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4840,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4950,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5060,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5170,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5280,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5390,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5500,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5610,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5700,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 76.38
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2259.55,
+        "tokens": {
+          "input_tokens": 1404,
+          "output_tokens": 103,
+          "total_tokens": 1507
+        },
+        "validationMs": 76.38,
+        "cumulativeMs": 2338.1,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL"
+      }
+    ],
+    "initial": {
+      "version": 1,
+      "name": "반경 원과 도넛 순차 공격",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 900,
+          "durationMs": 2100,
+          "damage": 40,
+          "x": 400,
+          "y": 130,
+          "radius": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 3000,
+          "warningMs": 700,
+          "durationMs": 2000,
+          "damage": 60,
+          "x": 400,
+          "y": 130,
+          "radius": 180,
+          "innerRadius": 140
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "반경 원과 도넛 순차 공격",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 900,
+          "durationMs": 2100,
+          "damage": 40,
+          "x": 400,
+          "y": 130,
+          "radius": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 3000,
+          "warningMs": 700,
+          "durationMs": 2000,
+          "damage": 60,
+          "x": 400,
+          "y": 130,
+          "radius": 180,
+          "innerRadius": 140
+        }
+      ]
+    },
+    "status": "FAIL",
+    "reason": "FAIL",
+    "elapsedMs": 2338.1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "source": "openai"
+  },
+  "updated": "2026-12-19T17:03:35.651694+00:00",
+  "B": {
+    "state": "FAILED",
+    "reason": "DUPLICATE",
+    "status": "FAIL",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "sequence",
+        "attacks": [
+          {
+            "type": "circle",
+            "radius": 90
+          },
+          {
+            "type": "donut",
+            "innerRadius": 140
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": []
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "FAIL",
+      "elapsedMs": 2338.1,
+      "tokens": {
+        "input_tokens": 1404,
+        "output_tokens": 103,
+        "total_tokens": 1507
+      },
+      "validationMs": 76.38,
+      "attempt": 0
+    },
+    "difficulty": "normal",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "반경 원과 도넛 순차 공격",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 900,
+          "durationMs": 2100,
+          "damage": 40,
+          "x": 400,
+          "y": 130,
+          "radius": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 3000,
+          "warningMs": 700,
+          "durationMs": 2000,
+          "damage": 60,
+          "x": 400,
+          "y": 130,
+          "radius": 180,
+          "innerRadius": 140
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "반경 원과 도넛 순차 공격",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 900,
+          "durationMs": 2100,
+          "damage": 40,
+          "x": 400,
+          "y": 130,
+          "radius": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 3900,
+          "warningMs": 900,
+          "durationMs": 2000,
+          "damage": 60,
+          "x": 400,
+          "y": 130,
+          "radius": 180,
+          "innerRadius": 140
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 3,
+    "llmCalls": 4,
+    "elapsedMs": 9819.24,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "반경 원과 도넛 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 2100,
+              "damage": 40,
+              "x": 400,
+              "y": 130,
+              "radius": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 3000,
+              "warningMs": 700,
+              "durationMs": 2000,
+              "damage": 60,
+              "x": 400,
+              "y": 130,
+              "radius": 180,
+              "innerRadius": 140
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "normal",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 900,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 35 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 3700,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 35 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.259391771019678
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.29874776386404295
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.33989266547406083
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.38461538461538464
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.4329159212880143
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.4847942754919499
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.5402504472271914
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.6010733452593918
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.667262969588551
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.738819320214669
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.817531305903399
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.8658318425760286
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9490161001788909
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9767441860465116
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9937388193202147
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4510,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4620,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4730,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4840,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4950,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5060,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5170,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5280,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5390,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5500,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5610,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5700,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.870304114490161
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4290,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4400,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4510,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4620,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4730,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4840,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4950,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5060,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5170,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5280,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5390,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5500,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5610,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5700,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 76.38
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2259.55,
+        "tokens": {
+          "input_tokens": 1404,
+          "output_tokens": 103,
+          "total_tokens": 1507
+        },
+        "validationMs": 76.38,
+        "cumulativeMs": 2338.1,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL"
+      },
+      {
+        "attempt": 1,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "반경 원과 도넛 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 2100,
+              "damage": 40,
+              "x": 400,
+              "y": 130,
+              "radius": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 3000,
+              "warningMs": 700,
+              "durationMs": 2000,
+              "damage": 60,
+              "x": 400,
+              "y": 130,
+              "radius": 180,
+              "innerRadius": 140
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "반경 원과 도넛 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 2100,
+              "damage": 40,
+              "x": 400,
+              "y": 130,
+              "radius": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 3000,
+              "warningMs": 900,
+              "durationMs": 2000,
+              "damage": 60,
+              "x": 400,
+              "y": 130,
+              "radius": 180,
+              "innerRadius": 140
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "normal",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 900,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 35 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 3900,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 35 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.259391771019678
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.29874776386404295
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.33989266547406083
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.38461538461538464
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.4329159212880143
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.4847942754919499
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.5402504472271914
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.6010733452593918
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.667262969588551
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.738819320214669
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.817531305903399
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.8658318425760286
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9490161001788909
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9767441860465116
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9937388193202147
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4510,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4620,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4730,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4840,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4950,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5060,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5170,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5280,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5390,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5500,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5610,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5720,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5830,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5900,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.870304114490161
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4290,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4400,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4510,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4620,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4730,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4840,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4950,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5060,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5170,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5280,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5390,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5500,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5610,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5720,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5830,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5900,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 71.562
+        },
+        "changes": [
+          {
+            "attackId": 2,
+            "field": "warningMs",
+            "before": 700,
+            "after": 900
+          }
+        ],
+        "explanation": "두 번째 도넛 예고 시간을 700ms에서 900ms로 연장하여 첫 번째 원 공격이 완전히 끝난 후 발동되도록 조정하였습니다.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "circle": 1,
+              "donut": 1
+            },
+            "damage": 100,
+            "durationMs": 5700
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "circle": 1,
+              "donut": 1
+            },
+            "damage": 100,
+            "durationMs": 5900
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 200,
+            "types": {
+              "circle": 0,
+              "donut": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 2311.2,
+        "tokens": {
+          "input_tokens": 1789,
+          "output_tokens": 148,
+          "total_tokens": 1937
+        },
+        "validationMs": 71.562,
+        "cumulativeMs": 4723.45,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "FAIL"
+      },
+      {
+        "attempt": 2,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "반경 원과 도넛 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 2100,
+              "damage": 40,
+              "x": 400,
+              "y": 130,
+              "radius": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 3000,
+              "warningMs": 900,
+              "durationMs": 2000,
+              "damage": 60,
+              "x": 400,
+              "y": 130,
+              "radius": 180,
+              "innerRadius": 140
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "반경 원과 도넛 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 2100,
+              "damage": 40,
+              "x": 400,
+              "y": 130,
+              "radius": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 3900,
+              "warningMs": 900,
+              "durationMs": 2000,
+              "damage": 60,
+              "x": 400,
+              "y": 130,
+              "radius": 180,
+              "innerRadius": 140
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "normal",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 900,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 35 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 4800,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 35 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.259391771019678
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.29874776386404295
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.33989266547406083
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.38461538461538464
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.4329159212880143
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.4847942754919499
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.5402504472271914
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.6010733452593918
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.667262969588551
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.738819320214669
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.817531305903399
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.8658318425760286
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9490161001788909
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9767441860465116
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9937388193202147
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4510,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4620,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4730,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4840,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4950,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5060,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5170,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5280,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5390,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5500,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5610,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5720,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5830,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5940,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6050,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6160,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6270,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6380,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6490,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6600,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6710,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6800,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.870304114490161
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4290,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4400,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4510,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4620,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4730,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4840,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4950,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5060,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5170,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5280,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5390,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5500,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5610,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5720,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5830,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5940,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6050,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6160,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6270,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6380,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6490,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6600,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6710,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6800,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 75.658
+        },
+        "changes": [
+          {
+            "attackId": 2,
+            "field": "startMs",
+            "before": 3000,
+            "after": 3900
+          }
+        ],
+        "explanation": "두 번째 도넛 공격의 예고 시간을 앞 공격 종료 후 시작 시점인 3900ms로 조정하여 피해 간섭을 없앴습니다.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "circle": 1,
+              "donut": 1
+            },
+            "damage": 100,
+            "durationMs": 5700
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "circle": 1,
+              "donut": 1
+            },
+            "damage": 100,
+            "durationMs": 6800
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 1100,
+            "types": {
+              "circle": 0,
+              "donut": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 2175.22,
+        "tokens": {
+          "input_tokens": 1928,
+          "output_tokens": 145,
+          "total_tokens": 2073
+        },
+        "validationMs": 75.658,
+        "cumulativeMs": 6983.38,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "FAIL"
+      },
+      {
+        "attempt": 3,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "반경 원과 도넛 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 2100,
+              "damage": 40,
+              "x": 400,
+              "y": 130,
+              "radius": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 3900,
+              "warningMs": 900,
+              "durationMs": 2000,
+              "damage": 60,
+              "x": 400,
+              "y": 130,
+              "radius": 180,
+              "innerRadius": 140
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "반경 원과 도넛 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 2100,
+              "damage": 40,
+              "x": 400,
+              "y": 130,
+              "radius": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 3900,
+              "warningMs": 900,
+              "durationMs": 2000,
+              "damage": 60,
+              "x": 400,
+              "y": 130,
+              "radius": 180,
+              "innerRadius": 140
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "normal",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 900,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 35 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 4800,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 35 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.259391771019678
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.29874776386404295
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.33989266547406083
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.38461538461538464
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.4329159212880143
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.4847942754919499
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.5402504472271914
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.6010733452593918
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.667262969588551
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.738819320214669
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.817531305903399
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.8658318425760286
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.9132379248658319,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9132379248658319
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9490161001788909
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9767441860465116
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9937388193202147
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4510,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4620,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4730,
+              "safeRatio": 1.0,
+              "reachableRatio": 1.0
+            },
+            {
+              "timeMs": 4840,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 4950,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5060,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5170,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5280,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5390,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5500,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5610,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5720,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5830,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 5940,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6050,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6160,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6270,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6380,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6490,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6600,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6710,
+              "safeRatio": 0.870304114490161,
+              "reachableRatio": 0.870304114490161
+            },
+            {
+              "timeMs": 6800,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.870304114490161
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4290,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4400,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4510,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4620,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4730,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4840,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4950,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5060,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5170,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5280,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5390,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5500,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5610,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5720,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5830,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5940,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6050,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6160,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6270,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6380,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6490,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6600,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6710,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 6800,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 75.401
+        },
+        "changes": [],
+        "explanation": "첫 번째 원 공격 종료 후 도넛 공격 예고가 시작되도록 두 번째 공격의 startMs를 3900으로 조정해 피해가 겹치지 않고 순차적으로 발생하게 수정함.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "circle": 1,
+              "donut": 1
+            },
+            "damage": 100,
+            "durationMs": 5700
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "circle": 1,
+              "donut": 1
+            },
+            "damage": 100,
+            "durationMs": 6800
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 1100,
+            "types": {
+              "circle": 0,
+              "donut": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 2743.52,
+        "tokens": {
+          "input_tokens": 2067,
+          "output_tokens": 155,
+          "total_tokens": 2222
+        },
+        "validationMs": 75.401,
+        "cumulativeMs": 9811.84,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "FAIL"
+      }
+    ]
+  }
+}

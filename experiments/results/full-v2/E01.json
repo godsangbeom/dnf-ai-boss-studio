@@ -1,0 +1,2754 @@
+{
+  "id": "E01",
+  "difficulty": "easy",
+  "group": "general",
+  "D": {
+    "state": "SUCCESS",
+    "reason": "PASS",
+    "status": "PASS",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "sequence",
+        "attacks": [
+          {
+            "type": "circle",
+            "x": 200,
+            "y": 240
+          },
+          {
+            "type": "circle",
+            "x": 600,
+            "y": 240
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": []
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "FAIL",
+      "elapsedMs": 5063.45,
+      "tokens": {
+        "input_tokens": 1419,
+        "output_tokens": 93,
+        "total_tokens": 1512
+      },
+      "validationMs": 98.036,
+      "attempt": 0
+    },
+    "difficulty": "easy",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "두 원형 폭발 순차 공격",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 800,
+          "durationMs": 800,
+          "damage": 10,
+          "x": 200,
+          "y": 240,
+          "radius": 100
+        },
+        {
+          "type": "circle",
+          "startMs": 1600,
+          "warningMs": 800,
+          "durationMs": 800,
+          "damage": 10,
+          "x": 600,
+          "y": 240,
+          "radius": 100
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "두 원형 폭발 순차 공격",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 900,
+          "durationMs": 800,
+          "damage": 10,
+          "x": 200,
+          "y": 240,
+          "radius": 100
+        },
+        {
+          "type": "circle",
+          "startMs": 1700,
+          "warningMs": 900,
+          "durationMs": 800,
+          "damage": 10,
+          "x": 600,
+          "y": 240,
+          "radius": 100
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 1,
+    "llmCalls": 2,
+    "elapsedMs": 9164.74,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "두 원형 폭발 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 800,
+              "durationMs": 800,
+              "damage": 10,
+              "x": 200,
+              "y": 240,
+              "radius": 100
+            },
+            {
+              "type": "circle",
+              "startMs": 1600,
+              "warningMs": 800,
+              "durationMs": 800,
+              "damage": 10,
+              "x": 600,
+              "y": 240,
+              "radius": 100
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "easy",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "900ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 1600,
+              "message": "예고 시간 부족",
+              "suggestion": "900ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.21198568872987478
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.24508050089445438
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.27996422182468694
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.31753130590339895
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.35778175313059035
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.4016100178890877
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.4490161001788909
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.5
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.5796064400715564
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.6627906976744186
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.7486583184257602
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8363148479427549
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8935599284436494
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9463327370304114
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.855098389982111
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8676207513416816
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8783542039355993
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8872987477638641
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3200,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8944543828264758
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 98.036
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 4958.52,
+        "tokens": {
+          "input_tokens": 1419,
+          "output_tokens": 93,
+          "total_tokens": 1512
+        },
+        "validationMs": 98.036,
+        "cumulativeMs": 5063.45,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL",
+        "search": {
+          "state": "NO_FEASIBLE_CANDIDATE",
+          "tested": 18,
+          "passed": 0,
+          "timeLimited": false,
+          "elapsedMs": 596.94,
+          "best": [
+            {
+              "pattern": {
+                "version": 1,
+                "name": "두 원형 폭발 순차 공격",
+                "attacks": [
+                  {
+                    "type": "circle",
+                    "startMs": 0,
+                    "warningMs": 910,
+                    "durationMs": 800,
+                    "damage": 10,
+                    "x": 200,
+                    "y": 240,
+                    "radius": 100
+                  },
+                  {
+                    "type": "circle",
+                    "startMs": 1600,
+                    "warningMs": 800,
+                    "durationMs": 800,
+                    "damage": 10,
+                    "x": 600,
+                    "y": 240,
+                    "radius": 100
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 1,
+                  "field": "warningMs",
+                  "before": 800,
+                  "after": 910
+                }
+              ],
+              "cost": 0.120879,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [
+                "WARNING"
+              ],
+              "last": {
+                "timeMs": 3200,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.8944543828264758
+              }
+            },
+            {
+              "pattern": {
+                "version": 1,
+                "name": "두 원형 폭발 순차 공격",
+                "attacks": [
+                  {
+                    "type": "circle",
+                    "startMs": 0,
+                    "warningMs": 800,
+                    "durationMs": 800,
+                    "damage": 10,
+                    "x": 200,
+                    "y": 240,
+                    "radius": 100
+                  },
+                  {
+                    "type": "circle",
+                    "startMs": 1600,
+                    "warningMs": 910,
+                    "durationMs": 800,
+                    "damage": 10,
+                    "x": 600,
+                    "y": 240,
+                    "radius": 100
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 2,
+                  "field": "warningMs",
+                  "before": 800,
+                  "after": 910
+                }
+              ],
+              "cost": 0.120879,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [
+                "WARNING"
+              ],
+              "last": {
+                "timeMs": 3310,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.8944543828264758
+              }
+            },
+            {
+              "pattern": {
+                "version": 1,
+                "name": "두 원형 폭발 순차 공격",
+                "attacks": [
+                  {
+                    "type": "circle",
+                    "startMs": 0,
+                    "warningMs": 1240,
+                    "durationMs": 800,
+                    "damage": 10,
+                    "x": 200,
+                    "y": 240,
+                    "radius": 100
+                  },
+                  {
+                    "type": "circle",
+                    "startMs": 1600,
+                    "warningMs": 800,
+                    "durationMs": 800,
+                    "damage": 10,
+                    "x": 600,
+                    "y": 240,
+                    "radius": 100
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 1,
+                  "field": "warningMs",
+                  "before": 800,
+                  "after": 1240
+                }
+              ],
+              "cost": 0.354839,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [
+                "WARNING"
+              ],
+              "last": {
+                "timeMs": 3200,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.8944543828264758
+              }
+            }
+          ]
+        },
+        "cumulativeMsWithSearch": 5664.95
+      },
+      {
+        "attempt": 1,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "두 원형 폭발 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 800,
+              "durationMs": 800,
+              "damage": 10,
+              "x": 200,
+              "y": 240,
+              "radius": 100
+            },
+            {
+              "type": "circle",
+              "startMs": 1600,
+              "warningMs": 800,
+              "durationMs": 800,
+              "damage": 10,
+              "x": 600,
+              "y": 240,
+              "radius": 100
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "두 원형 폭발 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 800,
+              "damage": 10,
+              "x": 200,
+              "y": 240,
+              "radius": 100
+            },
+            {
+              "type": "circle",
+              "startMs": 1700,
+              "warningMs": 900,
+              "durationMs": 800,
+              "damage": 10,
+              "x": 600,
+              "y": 240,
+              "radius": 100
+            }
+          ]
+        },
+        "validation": {
+          "status": "PASS",
+          "difficulty": "easy",
+          "static": {
+            "status": "PASS",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [],
+          "issues": [],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.24508050089445438
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.27996422182468694
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.31753130590339895
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.35778175313059035
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.4016100178890877
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.4490161001788909
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.5
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.5554561717352415
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.6422182468694096
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.7325581395348837
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8255813953488372
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8881932021466905
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9463327370304114
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.960644007155635
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9731663685152058
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8783542039355993
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8872987477638641
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3400,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8944543828264758
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3400,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 31.973
+        },
+        "changes": [
+          {
+            "attackId": 1,
+            "field": "warningMs",
+            "before": 800,
+            "after": 900
+          },
+          {
+            "attackId": 2,
+            "field": "startMs",
+            "before": 1600,
+            "after": 1700
+          },
+          {
+            "attackId": 2,
+            "field": "warningMs",
+            "before": 800,
+            "after": 900
+          }
+        ],
+        "explanation": "각 공격의 예고 시간을 900ms 이상으로 늘려 안정성을 높였습니다. 두 번째 공격의 시작 시간을 첫 공격 피해 종료 후로 조정하여 순차적으로 진행됩니다.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "circle": 2
+            },
+            "damage": 20,
+            "durationMs": 3200
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "circle": 2
+            },
+            "damage": 20,
+            "durationMs": 3400
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 200,
+            "types": {
+              "circle": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 3460.44,
+        "tokens": {
+          "input_tokens": 3789,
+          "output_tokens": 139,
+          "total_tokens": 3928
+        },
+        "validationMs": 31.973,
+        "cumulativeMs": 9159.61,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "PASS"
+      }
+    ]
+  },
+  "A": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "두 원형 폭발 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 800,
+              "durationMs": 800,
+              "damage": 10,
+              "x": 200,
+              "y": 240,
+              "radius": 100
+            },
+            {
+              "type": "circle",
+              "startMs": 1600,
+              "warningMs": 800,
+              "durationMs": 800,
+              "damage": 10,
+              "x": 600,
+              "y": 240,
+              "radius": 100
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "easy",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "900ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 1600,
+              "message": "예고 시간 부족",
+              "suggestion": "900ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.21198568872987478
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.24508050089445438
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.27996422182468694
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.31753130590339895
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.35778175313059035
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.4016100178890877
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.4490161001788909
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.5
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.5796064400715564
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.6627906976744186
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.7486583184257602
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8363148479427549
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8935599284436494
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9463327370304114
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.855098389982111
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8676207513416816
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8783542039355993
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8872987477638641
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3200,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8944543828264758
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 98.036
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 4958.52,
+        "tokens": {
+          "input_tokens": 1419,
+          "output_tokens": 93,
+          "total_tokens": 1512
+        },
+        "validationMs": 98.036,
+        "cumulativeMs": 5063.45,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL"
+      }
+    ],
+    "initial": {
+      "version": 1,
+      "name": "두 원형 폭발 순차 공격",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 800,
+          "durationMs": 800,
+          "damage": 10,
+          "x": 200,
+          "y": 240,
+          "radius": 100
+        },
+        {
+          "type": "circle",
+          "startMs": 1600,
+          "warningMs": 800,
+          "durationMs": 800,
+          "damage": 10,
+          "x": 600,
+          "y": 240,
+          "radius": 100
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "두 원형 폭발 순차 공격",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 800,
+          "durationMs": 800,
+          "damage": 10,
+          "x": 200,
+          "y": 240,
+          "radius": 100
+        },
+        {
+          "type": "circle",
+          "startMs": 1600,
+          "warningMs": 800,
+          "durationMs": 800,
+          "damage": 10,
+          "x": 600,
+          "y": 240,
+          "radius": 100
+        }
+      ]
+    },
+    "status": "FAIL",
+    "reason": "FAIL",
+    "elapsedMs": 5063.45,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "source": "openai"
+  },
+  "updated": "2026-12-19T17:02:34.101086+00:00",
+  "B": {
+    "state": "FAILED",
+    "reason": "DUPLICATE",
+    "status": "FAIL",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "sequence",
+        "attacks": [
+          {
+            "type": "circle",
+            "x": 200,
+            "y": 240
+          },
+          {
+            "type": "circle",
+            "x": 600,
+            "y": 240
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": []
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "FAIL",
+      "elapsedMs": 5063.45,
+      "tokens": {
+        "input_tokens": 1419,
+        "output_tokens": 93,
+        "total_tokens": 1512
+      },
+      "validationMs": 98.036,
+      "attempt": 0
+    },
+    "difficulty": "easy",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "두 원형 폭발 순차 공격",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 800,
+          "durationMs": 800,
+          "damage": 10,
+          "x": 200,
+          "y": 240,
+          "radius": 100
+        },
+        {
+          "type": "circle",
+          "startMs": 1600,
+          "warningMs": 800,
+          "durationMs": 800,
+          "damage": 10,
+          "x": 600,
+          "y": 240,
+          "radius": 100
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "두 원형 폭발 순차 공격",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 800,
+          "durationMs": 800,
+          "damage": 10,
+          "x": 200,
+          "y": 240,
+          "radius": 100
+        },
+        {
+          "type": "circle",
+          "startMs": 1600,
+          "warningMs": 800,
+          "durationMs": 800,
+          "damage": 10,
+          "x": 600,
+          "y": 240,
+          "radius": 100
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 1,
+    "llmCalls": 2,
+    "elapsedMs": 10896.06,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "두 원형 폭발 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 800,
+              "durationMs": 800,
+              "damage": 10,
+              "x": 200,
+              "y": 240,
+              "radius": 100
+            },
+            {
+              "type": "circle",
+              "startMs": 1600,
+              "warningMs": 800,
+              "durationMs": 800,
+              "damage": 10,
+              "x": 600,
+              "y": 240,
+              "radius": 100
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "easy",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "900ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 1600,
+              "message": "예고 시간 부족",
+              "suggestion": "900ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.21198568872987478
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.24508050089445438
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.27996422182468694
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.31753130590339895
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.35778175313059035
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.4016100178890877
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.4490161001788909
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.5
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.5796064400715564
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.6627906976744186
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.7486583184257602
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8363148479427549
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8935599284436494
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9463327370304114
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.855098389982111
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8676207513416816
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8783542039355993
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8872987477638641
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3200,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8944543828264758
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 98.036
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 4958.52,
+        "tokens": {
+          "input_tokens": 1419,
+          "output_tokens": 93,
+          "total_tokens": 1512
+        },
+        "validationMs": 98.036,
+        "cumulativeMs": 5063.45,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL"
+      },
+      {
+        "attempt": 1,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "두 원형 폭발 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 800,
+              "durationMs": 800,
+              "damage": 10,
+              "x": 200,
+              "y": 240,
+              "radius": 100
+            },
+            {
+              "type": "circle",
+              "startMs": 1600,
+              "warningMs": 800,
+              "durationMs": 800,
+              "damage": 10,
+              "x": 600,
+              "y": 240,
+              "radius": 100
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "두 원형 폭발 순차 공격",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 800,
+              "durationMs": 800,
+              "damage": 10,
+              "x": 200,
+              "y": 240,
+              "radius": 100
+            },
+            {
+              "type": "circle",
+              "startMs": 1600,
+              "warningMs": 800,
+              "durationMs": 800,
+              "damage": 10,
+              "x": 600,
+              "y": 240,
+              "radius": 100
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "easy",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "900ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 1600,
+              "message": "예고 시간 부족",
+              "suggestion": "900ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.21198568872987478
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.24508050089445438
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.27996422182468694
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.31753130590339895
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.35778175313059035
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.4016100178890877
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.4490161001788909
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.5
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.5796064400715564
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.6627906976744186
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.7486583184257602
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8363148479427549
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8935599284436494
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9463327370304114
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.855098389982111
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8676207513416816
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8783542039355993
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8872987477638641
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.8944543828264758
+            },
+            {
+              "timeMs": 3200,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8944543828264758
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 84.17
+        },
+        "changes": [],
+        "explanation": "두 원형 폭발의 피해 시간과 예고 시간을 유지하며, 공격들 사이에 간격을 둬 순차적으로 발동하도록 조정하여 무력화 불가능한 경로를 확보함.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "circle": 2
+            },
+            "damage": 20,
+            "durationMs": 3200
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "circle": 2
+            },
+            "damage": 20,
+            "durationMs": 3200
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 0,
+            "types": {
+              "circle": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 5733.34,
+        "tokens": {
+          "input_tokens": 1780,
+          "output_tokens": 145,
+          "total_tokens": 1925
+        },
+        "validationMs": 84.17,
+        "cumulativeMs": 10889.9,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "FAIL"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+﻿id,difficulty,group,method,source,initial,status,reason,issues,elapsedMs,repairs,calls,meets,countKept,typesKept,damagePct,areaPct,durationPct,input_tokens,output_tokens
+E01,easy,general,A,openai,PASS,PASS,PASS,,4817.18,0,1,True,True,True,0.0,0.0,0.0,1123,102
+E01,easy,general,C,openai,PASS,PASS,PASS,,4825.14,0,1,True,True,True,0.0,0.0,0.0,1123,102
+N06,normal,challenge,A,openai,PASS,PASS,PASS,,2563.11,0,1,False,True,True,0.0,0.0,0.0,1130,102
+N06,normal,challenge,C,openai,PASS,PASS,PASS,,2567.06,0,1,False,True,True,0.0,0.0,0.0,1130,102
+H07,hard,challenge,A,openai,FAIL,FAIL,FAIL,FULL_GRID|NO_PATH,2707.27,0,1,True,True,True,0.0,0.0,0.0,1133,112
+H07,hard,challenge,C,openai,FAIL,FAIL,REPAIR_LIMIT,FULL_GRID|NO_PATH,14418.26,3,4,False,True,True,0.0,-25.706,0.036,8394,686

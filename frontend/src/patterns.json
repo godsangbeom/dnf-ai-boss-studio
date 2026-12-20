@@ -1,0 +1,170 @@
+[
+  {
+    "version": 1,
+    "name": "오중 연쇄",
+    "attacks": [
+      {
+        "type": "circle",
+        "startMs": 0,
+        "warningMs": 1400,
+        "durationMs": 500,
+        "damage": 15,
+        "x": 400,
+        "y": 360,
+        "radius": 100
+      },
+      {
+        "type": "line",
+        "startMs": 1200,
+        "warningMs": 1100,
+        "durationMs": 550,
+        "damage": 20,
+        "x": 400,
+        "y": 130,
+        "length": 360,
+        "width": 90,
+        "direction": 90
+      },
+      {
+        "type": "sector",
+        "startMs": 2600,
+        "warningMs": 1200,
+        "durationMs": 600,
+        "damage": 20,
+        "x": 400,
+        "y": 130,
+        "radius": 330,
+        "direction": 90,
+        "angle": 85
+      },
+      {
+        "type": "donut",
+        "startMs": 4200,
+        "warningMs": 1200,
+        "durationMs": 500,
+        "damage": 25,
+        "x": 400,
+        "y": 130,
+        "radius": 360,
+        "innerRadius": 150
+      },
+      {
+        "type": "tracking",
+        "startMs": 5700,
+        "warningMs": 1700,
+        "durationMs": 600,
+        "damage": 20,
+        "radius": 90,
+        "lockMs": 650
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "name": "고리의 중심",
+    "attacks": [
+      {
+        "type": "donut",
+        "startMs": 0,
+        "warningMs": 1500,
+        "durationMs": 500,
+        "damage": 20,
+        "x": 400,
+        "y": 240,
+        "radius": 280,
+        "innerRadius": 125
+      },
+      {
+        "type": "circle",
+        "startMs": 1400,
+        "warningMs": 1200,
+        "durationMs": 400,
+        "damage": 20,
+        "x": 400,
+        "y": 240,
+        "radius": 125
+      },
+      {
+        "type": "line",
+        "startMs": 2500,
+        "warningMs": 1100,
+        "durationMs": 650,
+        "damage": 25,
+        "x": 0,
+        "y": 240,
+        "length": 800,
+        "width": 110,
+        "direction": 0
+      },
+      {
+        "type": "sector",
+        "startMs": 3900,
+        "warningMs": 1400,
+        "durationMs": 600,
+        "damage": 25,
+        "x": 400,
+        "y": 130,
+        "radius": 450,
+        "direction": 90,
+        "angle": 135
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "name": "쌍검 추격",
+    "attacks": [
+      {
+        "type": "tracking",
+        "startMs": 0,
+        "warningMs": 1500,
+        "durationMs": 450,
+        "damage": 25,
+        "radius": 80,
+        "lockMs": 600
+      },
+      {
+        "type": "line",
+        "startMs": 1000,
+        "warningMs": 1200,
+        "durationMs": 500,
+        "damage": 20,
+        "x": 400,
+        "y": 130,
+        "length": 480,
+        "width": 80,
+        "direction": 45
+      },
+      {
+        "type": "line",
+        "startMs": 1000,
+        "warningMs": 1200,
+        "durationMs": 500,
+        "damage": 20,
+        "x": 400,
+        "y": 130,
+        "length": 480,
+        "width": 80,
+        "direction": 135
+      },
+      {
+        "type": "tracking",
+        "startMs": 2200,
+        "warningMs": 1500,
+        "durationMs": 500,
+        "damage": 25,
+        "radius": 95,
+        "lockMs": 650
+      },
+      {
+        "type": "tracking",
+        "startMs": 3500,
+        "warningMs": 1500,
+        "durationMs": 500,
+        "damage": 25,
+        "radius": 95,
+        "lockMs": 650
+      }
+    ]
+  }
+]

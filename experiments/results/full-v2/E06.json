@@ -1,0 +1,726 @@
+{
+  "id": "E06",
+  "difficulty": "easy",
+  "group": "challenge",
+  "D": {
+    "state": "CONSTRAINT_CONFLICT",
+    "reason": "CONSTRAINT_CONFLICT",
+    "status": "FAIL",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "sequence",
+        "attacks": [
+          {
+            "type": "circle",
+            "x": 400,
+            "y": 360,
+            "radius": 240,
+            "fireMs": 900
+          },
+          {
+            "type": "circle"
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": []
+    },
+    "conflict": {
+      "attackId": 1,
+      "required": {
+        "type": "circle",
+        "x": 400,
+        "y": 360,
+        "radius": 240,
+        "fireMs": 900
+      },
+      "maxDistancePx": 216.0,
+      "mustExceedPx": 250,
+      "message": "#1 900ms 발동 시 중심 거리 상한 216px, 무피격에는 250px 초과 필요",
+      "alternatives": [
+        "최소 1042ms 이후로 발동 늦추기 (필요조건)",
+        "반경을 줄이기",
+        "중심을 시작점에서 멀리 옮기기"
+      ],
+      "approvalRequired": true
+    },
+    "baseline": {
+      "status": "FAIL",
+      "elapsedMs": 2254.54,
+      "tokens": {
+        "input_tokens": 1430,
+        "output_tokens": 96,
+        "total_tokens": 1526
+      },
+      "validationMs": 15.668,
+      "attempt": 0
+    },
+    "difficulty": "easy",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "연속 원형 공격 - 쉬움 난이도",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 900,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 240
+        },
+        {
+          "type": "circle",
+          "startMs": 1500,
+          "warningMs": 900,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 240
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "연속 원형 공격 - 쉬움 난이도",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 900,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 240
+        },
+        {
+          "type": "circle",
+          "startMs": 1500,
+          "warningMs": 900,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 240
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 2258.11,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "연속 원형 공격 - 쉬움 난이도",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 600,
+              "damage": 10,
+              "x": 400,
+              "y": 360,
+              "radius": 240
+            },
+            {
+              "type": "circle",
+              "startMs": 1500,
+              "warningMs": 900,
+              "durationMs": 600,
+              "damage": 10,
+              "x": 400,
+              "y": 360,
+              "radius": 240
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "easy",
+          "static": {
+            "status": "PASS",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 900,
+          "attackIds": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 900,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 900,
+              "safeRatio": 0.5813953488372092,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 15.668
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2236.53,
+        "tokens": {
+          "input_tokens": 1430,
+          "output_tokens": 96,
+          "total_tokens": 1526
+        },
+        "validationMs": 15.668,
+        "cumulativeMs": 2254.54,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL"
+      }
+    ]
+  },
+  "A": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "연속 원형 공격 - 쉬움 난이도",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 600,
+              "damage": 10,
+              "x": 400,
+              "y": 360,
+              "radius": 240
+            },
+            {
+              "type": "circle",
+              "startMs": 1500,
+              "warningMs": 900,
+              "durationMs": 600,
+              "damage": 10,
+              "x": 400,
+              "y": 360,
+              "radius": 240
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "easy",
+          "static": {
+            "status": "PASS",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 900,
+          "attackIds": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 900,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 900,
+              "safeRatio": 0.5813953488372092,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 15.668
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2236.53,
+        "tokens": {
+          "input_tokens": 1430,
+          "output_tokens": 96,
+          "total_tokens": 1526
+        },
+        "validationMs": 15.668,
+        "cumulativeMs": 2254.54,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL"
+      }
+    ],
+    "initial": {
+      "version": 1,
+      "name": "연속 원형 공격 - 쉬움 난이도",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 900,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 240
+        },
+        {
+          "type": "circle",
+          "startMs": 1500,
+          "warningMs": 900,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 240
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "연속 원형 공격 - 쉬움 난이도",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 900,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 240
+        },
+        {
+          "type": "circle",
+          "startMs": 1500,
+          "warningMs": 900,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 240
+        }
+      ]
+    },
+    "status": "FAIL",
+    "reason": "FAIL",
+    "elapsedMs": 2254.54,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "source": "openai"
+  },
+  "updated": "2026-12-19T17:03:05.256194+00:00",
+  "B": {
+    "state": "CONSTRAINT_CONFLICT",
+    "reason": "CONSTRAINT_CONFLICT",
+    "status": "FAIL",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "sequence",
+        "attacks": [
+          {
+            "type": "circle",
+            "x": 400,
+            "y": 360,
+            "radius": 240,
+            "fireMs": 900
+          },
+          {
+            "type": "circle"
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": []
+    },
+    "conflict": {
+      "attackId": 1,
+      "required": {
+        "type": "circle",
+        "x": 400,
+        "y": 360,
+        "radius": 240,
+        "fireMs": 900
+      },
+      "maxDistancePx": 216.0,
+      "mustExceedPx": 250,
+      "message": "#1 900ms 발동 시 중심 거리 상한 216px, 무피격에는 250px 초과 필요",
+      "alternatives": [
+        "최소 1042ms 이후로 발동 늦추기 (필요조건)",
+        "반경을 줄이기",
+        "중심을 시작점에서 멀리 옮기기"
+      ],
+      "approvalRequired": true
+    },
+    "baseline": {
+      "status": "FAIL",
+      "elapsedMs": 2254.54,
+      "tokens": {
+        "input_tokens": 1430,
+        "output_tokens": 96,
+        "total_tokens": 1526
+      },
+      "validationMs": 15.668,
+      "attempt": 0
+    },
+    "difficulty": "easy",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "연속 원형 공격 - 쉬움 난이도",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 900,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 240
+        },
+        {
+          "type": "circle",
+          "startMs": 1500,
+          "warningMs": 900,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 240
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "연속 원형 공격 - 쉬움 난이도",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 0,
+          "warningMs": 900,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 240
+        },
+        {
+          "type": "circle",
+          "startMs": 1500,
+          "warningMs": 900,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 240
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 2255.15,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "연속 원형 공격 - 쉬움 난이도",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 0,
+              "warningMs": 900,
+              "durationMs": 600,
+              "damage": 10,
+              "x": 400,
+              "y": 360,
+              "radius": 240
+            },
+            {
+              "type": "circle",
+              "startMs": 1500,
+              "warningMs": 900,
+              "durationMs": 600,
+              "damage": 10,
+              "x": 400,
+              "y": 360,
+              "radius": 240
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "easy",
+          "static": {
+            "status": "PASS",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 900,
+          "attackIds": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 900,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 900,
+              "safeRatio": 0.5813953488372092,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 15.668
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2236.53,
+        "tokens": {
+          "input_tokens": 1430,
+          "output_tokens": 96,
+          "total_tokens": 1526
+        },
+        "validationMs": 15.668,
+        "cumulativeMs": 2254.54,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL"
+      }
+    ]
+  }
+}

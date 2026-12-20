@@ -1,0 +1,2611 @@
+{
+  "id": "H07",
+  "difficulty": "hard",
+  "group": "challenge",
+  "D": {
+    "state": "SUCCESS",
+    "reason": "PASS",
+    "status": "PASS",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "overlap",
+        "overlapMs": 1,
+        "attacks": [
+          {
+            "type": "donut",
+            "x": 400,
+            "y": 240,
+            "innerRadius": 70,
+            "radius": 500
+          },
+          {
+            "type": "line",
+            "width": 160
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": []
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "FAIL",
+      "elapsedMs": 2366.76,
+      "tokens": {
+        "input_tokens": 1445,
+        "output_tokens": 115,
+        "total_tokens": 1560
+      },
+      "validationMs": 6.286,
+      "attempt": 0
+    },
+    "difficulty": "hard",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 200,
+          "durationMs": 1000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "radius": 500,
+          "innerRadius": 70
+        },
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 150,
+          "durationMs": 1050,
+          "damage": 25,
+          "x": 400,
+          "y": 240,
+          "length": 600,
+          "width": 160,
+          "direction": 0
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 460,
+          "durationMs": 1150,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "radius": 500,
+          "innerRadius": 70
+        },
+        {
+          "type": "line",
+          "startMs": 275,
+          "warningMs": 350,
+          "durationMs": 1150,
+          "damage": 25,
+          "x": 400,
+          "y": 240,
+          "length": 600,
+          "width": 160,
+          "direction": 0
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 3,
+    "llmCalls": 4,
+    "elapsedMs": 13098.16,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 1000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 150,
+              "durationMs": 1050,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 200,
+                "endMs": 1200,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 45
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 200,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1,
+                2
+              ],
+              "timeMs": 200,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 200,
+              "safeRatio": 0.012522361359570633,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 6.286
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2358.43,
+        "tokens": {
+          "input_tokens": 1445,
+          "output_tokens": 115,
+          "total_tokens": 1560
+        },
+        "validationMs": 6.286,
+        "cumulativeMs": 2366.76,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL",
+        "search": {
+          "state": "NO_FEASIBLE_CANDIDATE",
+          "tested": 24,
+          "passed": 0,
+          "timeLimited": false,
+          "elapsedMs": 153.89,
+          "best": [
+            {
+              "pattern": {
+                "version": 1,
+                "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+                "attacks": [
+                  {
+                    "type": "donut",
+                    "startMs": 0,
+                    "warningMs": 200,
+                    "durationMs": 1000,
+                    "damage": 20,
+                    "x": 400,
+                    "y": 240,
+                    "radius": 500,
+                    "innerRadius": 70
+                  },
+                  {
+                    "type": "line",
+                    "startMs": 0,
+                    "warningMs": 350,
+                    "durationMs": 1050,
+                    "damage": 25,
+                    "x": 400,
+                    "y": 240,
+                    "length": 600,
+                    "width": 160,
+                    "direction": 0
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 2,
+                  "field": "warningMs",
+                  "before": 150,
+                  "after": 350
+                }
+              ],
+              "cost": 0.571429,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": 200,
+              "issues": [
+                "WARNING",
+                "NO_PATH"
+              ],
+              "last": {
+                "timeMs": 200,
+                "safeRatio": 0.030411449016100156,
+                "reachableRatio": 0
+              }
+            },
+            {
+              "pattern": {
+                "version": 1,
+                "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+                "attacks": [
+                  {
+                    "type": "donut",
+                    "startMs": 0,
+                    "warningMs": 200,
+                    "durationMs": 1000,
+                    "damage": 20,
+                    "x": 400,
+                    "y": 240,
+                    "radius": 500,
+                    "innerRadius": 70
+                  },
+                  {
+                    "type": "line",
+                    "startMs": 0,
+                    "warningMs": 590,
+                    "durationMs": 1050,
+                    "damage": 25,
+                    "x": 400,
+                    "y": 240,
+                    "length": 600,
+                    "width": 160,
+                    "direction": 0
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 2,
+                  "field": "warningMs",
+                  "before": 150,
+                  "after": 590
+                }
+              ],
+              "cost": 0.745763,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": 200,
+              "issues": [
+                "WARNING",
+                "NO_PATH"
+              ],
+              "last": {
+                "timeMs": 200,
+                "safeRatio": 0.030411449016100156,
+                "reachableRatio": 0
+              }
+            },
+            {
+              "pattern": {
+                "version": 1,
+                "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+                "attacks": [
+                  {
+                    "type": "donut",
+                    "startMs": 0,
+                    "warningMs": 200,
+                    "durationMs": 1000,
+                    "damage": 20,
+                    "x": 400,
+                    "y": 240,
+                    "radius": 500,
+                    "innerRadius": 70
+                  },
+                  {
+                    "type": "line",
+                    "startMs": 0,
+                    "warningMs": 1030,
+                    "durationMs": 1050,
+                    "damage": 25,
+                    "x": 400,
+                    "y": 240,
+                    "length": 600,
+                    "width": 160,
+                    "direction": 0
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 2,
+                  "field": "warningMs",
+                  "before": 150,
+                  "after": 1030
+                }
+              ],
+              "cost": 0.854369,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": 200,
+              "issues": [
+                "WARNING",
+                "NO_PATH"
+              ],
+              "last": {
+                "timeMs": 200,
+                "safeRatio": 0.030411449016100156,
+                "reachableRatio": 0
+              }
+            }
+          ]
+        },
+        "cumulativeMsWithSearch": 2524.53
+      },
+      {
+        "attempt": 1,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 1000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 150,
+              "durationMs": 1050,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 350,
+              "durationMs": 1150,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 350,
+              "durationMs": 1150,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "PASS",
+            "overlaps": [
+              {
+                "startMs": 350,
+                "endMs": 1500,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 45
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 350,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1,
+                2
+              ],
+              "timeMs": 350,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 350,
+              "safeRatio": 0.012522361359570633,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 7.805
+        },
+        "changes": [
+          {
+            "attackId": 1,
+            "field": "durationMs",
+            "before": 1000,
+            "after": 1150
+          },
+          {
+            "attackId": 1,
+            "field": "warningMs",
+            "before": 200,
+            "after": 350
+          },
+          {
+            "attackId": 2,
+            "field": "durationMs",
+            "before": 1050,
+            "after": 1150
+          },
+          {
+            "attackId": 2,
+            "field": "warningMs",
+            "before": 150,
+            "after": 350
+          }
+        ],
+        "explanation": "두 공격 모두 예고 시간을 350ms로 늘려 충분한 대비 시간 확보. 두 공격 피해 유효 시간 1150ms로 맞춰 최소 1ms 이상 완전 겹치도록 조정함. 무피격 경로 확보를 위해 기간과 위치 조정으로 안전한 통과 경로 유지.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "donut": 1,
+              "line": 1
+            },
+            "damage": 45,
+            "durationMs": 1200
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "donut": 1,
+              "line": 1
+            },
+            "damage": 45,
+            "durationMs": 1500
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 300,
+            "types": {
+              "donut": 0,
+              "line": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 3558.76,
+        "tokens": {
+          "input_tokens": 3102,
+          "output_tokens": 190,
+          "total_tokens": 3292
+        },
+        "validationMs": 7.805,
+        "cumulativeMs": 6093.21,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "FAIL",
+        "search": {
+          "state": "NO_FEASIBLE_CANDIDATE",
+          "tested": 24,
+          "passed": 0,
+          "timeLimited": false,
+          "elapsedMs": 280.75,
+          "best": [
+            {
+              "pattern": {
+                "version": 1,
+                "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+                "attacks": [
+                  {
+                    "type": "donut",
+                    "startMs": 0,
+                    "warningMs": 350,
+                    "durationMs": 1150,
+                    "damage": 20,
+                    "x": 400,
+                    "y": 240,
+                    "radius": 500,
+                    "innerRadius": 70
+                  },
+                  {
+                    "type": "line",
+                    "startMs": 0,
+                    "warningMs": 350,
+                    "durationMs": 920,
+                    "damage": 25,
+                    "x": 400,
+                    "y": 240,
+                    "length": 600,
+                    "width": 160,
+                    "direction": 0
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 2,
+                  "field": "durationMs",
+                  "before": 1150,
+                  "after": 920
+                }
+              ],
+              "cost": 1.254244,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": 350,
+              "issues": [
+                "NO_PATH"
+              ],
+              "last": {
+                "timeMs": 350,
+                "safeRatio": 0.012522361359570633,
+                "reachableRatio": 0
+              }
+            },
+            {
+              "pattern": {
+                "version": 1,
+                "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+                "attacks": [
+                  {
+                    "type": "donut",
+                    "startMs": 0,
+                    "warningMs": 350,
+                    "durationMs": 1150,
+                    "damage": 20,
+                    "x": 400,
+                    "y": 240,
+                    "radius": 500,
+                    "innerRadius": 70
+                  },
+                  {
+                    "type": "line",
+                    "startMs": 0,
+                    "warningMs": 460,
+                    "durationMs": 1150,
+                    "damage": 25,
+                    "x": 400,
+                    "y": 240,
+                    "length": 600,
+                    "width": 160,
+                    "direction": 0
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 2,
+                  "field": "warningMs",
+                  "before": 350,
+                  "after": 460
+                }
+              ],
+              "cost": 1.319876,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": 350,
+              "issues": [
+                "NO_PATH"
+              ],
+              "last": {
+                "timeMs": 350,
+                "safeRatio": 0.030411449016100156,
+                "reachableRatio": 0
+              }
+            },
+            {
+              "pattern": {
+                "version": 1,
+                "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+                "attacks": [
+                  {
+                    "type": "donut",
+                    "startMs": 0,
+                    "warningMs": 350,
+                    "durationMs": 1150,
+                    "damage": 20,
+                    "x": 400,
+                    "y": 240,
+                    "radius": 500,
+                    "innerRadius": 70
+                  },
+                  {
+                    "type": "line",
+                    "startMs": 0,
+                    "warningMs": 350,
+                    "durationMs": 1150,
+                    "damage": 25,
+                    "x": 500,
+                    "y": 240,
+                    "length": 600,
+                    "width": 160,
+                    "direction": 0
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 2,
+                  "field": "x",
+                  "before": 400,
+                  "after": 500
+                }
+              ],
+              "cost": 1.417391,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": 350,
+              "issues": [
+                "NO_PATH"
+              ],
+              "last": {
+                "timeMs": 350,
+                "safeRatio": 0.030411449016100156,
+                "reachableRatio": 0
+              }
+            }
+          ]
+        },
+        "cumulativeMsWithSearch": 6378.27
+      },
+      {
+        "attempt": 2,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 350,
+              "durationMs": 1150,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 350,
+              "durationMs": 1150,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 350,
+              "durationMs": 1150,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 275,
+              "warningMs": 350,
+              "durationMs": 1150,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "PASS",
+            "overlaps": [
+              {
+                "startMs": 625,
+                "endMs": 1500,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 45
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 350,
+          "attackIds": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 350,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 350,
+              "safeRatio": 0.030411449016100156,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 6.355
+        },
+        "changes": [
+          {
+            "attackId": 2,
+            "field": "startMs",
+            "before": 0,
+            "after": 275
+          }
+        ],
+        "explanation": "직선 공격의 startMs를 275ms로 늦춰 도넛 예고 시간과 피해 구간이 최소 1ms 겹치면서도, 플레이어가 안전하게 무피격 경로를 확보할 수 있도록 수정함.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "donut": 1,
+              "line": 1
+            },
+            "damage": 45,
+            "durationMs": 1200
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "donut": 1,
+              "line": 1
+            },
+            "damage": 45,
+            "durationMs": 1775
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 575,
+            "types": {
+              "donut": 0,
+              "line": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 3180.84,
+        "tokens": {
+          "input_tokens": 3264,
+          "output_tokens": 175,
+          "total_tokens": 3439
+        },
+        "validationMs": 6.355,
+        "cumulativeMs": 9567.55,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "FAIL",
+        "search": {
+          "state": "FOUND",
+          "tested": 8,
+          "passed": 6,
+          "timeLimited": false,
+          "elapsedMs": 197.15,
+          "best": [
+            {
+              "pattern": {
+                "version": 1,
+                "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+                "attacks": [
+                  {
+                    "type": "donut",
+                    "startMs": 0,
+                    "warningMs": 460,
+                    "durationMs": 1150,
+                    "damage": 20,
+                    "x": 400,
+                    "y": 240,
+                    "radius": 500,
+                    "innerRadius": 70
+                  },
+                  {
+                    "type": "line",
+                    "startMs": 275,
+                    "warningMs": 350,
+                    "durationMs": 1150,
+                    "damage": 25,
+                    "x": 400,
+                    "y": 240,
+                    "length": 600,
+                    "width": 160,
+                    "direction": 0
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 1,
+                  "field": "warningMs",
+                  "before": 350,
+                  "after": 460
+                }
+              ],
+              "cost": 2.354037,
+              "status": "PASS",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [],
+              "last": {
+                "timeMs": 1775,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.025044722719141325
+              }
+            },
+            {
+              "pattern": {
+                "version": 1,
+                "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+                "attacks": [
+                  {
+                    "type": "donut",
+                    "startMs": 0,
+                    "warningMs": 790,
+                    "durationMs": 1150,
+                    "damage": 20,
+                    "x": 400,
+                    "y": 240,
+                    "radius": 500,
+                    "innerRadius": 70
+                  },
+                  {
+                    "type": "line",
+                    "startMs": 275,
+                    "warningMs": 350,
+                    "durationMs": 1150,
+                    "damage": 25,
+                    "x": 400,
+                    "y": 240,
+                    "length": 600,
+                    "width": 160,
+                    "direction": 0
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 1,
+                  "field": "warningMs",
+                  "before": 350,
+                  "after": 790
+                }
+              ],
+              "cost": 2.535655,
+              "status": "PASS",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [],
+              "last": {
+                "timeMs": 1940,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.012522361359570662
+              }
+            },
+            {
+              "pattern": {
+                "version": 1,
+                "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+                "attacks": [
+                  {
+                    "type": "donut",
+                    "startMs": 0,
+                    "warningMs": 1230,
+                    "durationMs": 1150,
+                    "damage": 20,
+                    "x": 400,
+                    "y": 240,
+                    "radius": 500,
+                    "innerRadius": 70
+                  },
+                  {
+                    "type": "line",
+                    "startMs": 275,
+                    "warningMs": 350,
+                    "durationMs": 1150,
+                    "damage": 25,
+                    "x": 400,
+                    "y": 240,
+                    "length": 600,
+                    "width": 160,
+                    "direction": 0
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 1,
+                  "field": "warningMs",
+                  "before": 350,
+                  "after": 1230
+                }
+              ],
+              "cost": 2.626218,
+              "status": "PASS",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [],
+              "last": {
+                "timeMs": 2380,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.03041144901610018
+              }
+            }
+          ]
+        },
+        "cumulativeMsWithSearch": 9769.07
+      },
+      {
+        "attempt": 3,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 350,
+              "durationMs": 1150,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 275,
+              "warningMs": 350,
+              "durationMs": 1150,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 460,
+              "durationMs": 1150,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 275,
+              "warningMs": 350,
+              "durationMs": 1150,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "PASS",
+          "difficulty": "hard",
+          "static": {
+            "status": "PASS",
+            "overlaps": [
+              {
+                "startMs": 625,
+                "endMs": 1610,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 45
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [],
+          "issues": [],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 0.030411449016100156,
+              "reachableRatio": 0.007155635062611807
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 0.012522361359570633,
+              "reachableRatio": 0.005366726296958855
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 0.012522361359570633,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.012522361359570633,
+              "reachableRatio": 0.01073345259391771
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.012522361359570633,
+              "reachableRatio": 0.012522361359570662
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.012522361359570633,
+              "reachableRatio": 0.012522361359570662
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.012522361359570633,
+              "reachableRatio": 0.012522361359570662
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.012522361359570633,
+              "reachableRatio": 0.012522361359570662
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.012522361359570633,
+              "reachableRatio": 0.012522361359570662
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.012522361359570633,
+              "reachableRatio": 0.012522361359570662
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.8032200357781754,
+              "reachableRatio": 0.012522361359570662
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.8032200357781754,
+              "reachableRatio": 0.025044722719141325
+            },
+            {
+              "timeMs": 1775,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.025044722719141325
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400.0,
+              "y": 341.9999999999993,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 220,
+              "x": 400.0,
+              "y": 323.99999999999864,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 330,
+              "x": 400.0,
+              "y": 305.99999999999795,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 440,
+              "x": 382.011203486617,
+              "y": 288.01120348661493,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 550,
+              "x": 382.011203486617,
+              "y": 288.01120348661493,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 382.011203486617,
+              "y": 288.01120348661493,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 382.011203486617,
+              "y": 288.01120348661493,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 382.011203486617,
+              "y": 288.01120348661493,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 382.011203486617,
+              "y": 288.01120348661493,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 382.011203486617,
+              "y": 288.01120348661493,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 382.011203486617,
+              "y": 288.01120348661493,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 382.011203486617,
+              "y": 288.01120348661493,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 382.011203486617,
+              "y": 288.01120348661493,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 382.011203486617,
+              "y": 288.01120348661493,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 382.011203486617,
+              "y": 288.01120348661493,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 382.011203486617,
+              "y": 306.0112034866156,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 1775,
+              "x": 382.011203486617,
+              "y": 306.0112034866156,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 16.456
+        },
+        "changes": [
+          {
+            "attackId": 1,
+            "field": "warningMs",
+            "before": 350,
+            "after": 460
+          }
+        ],
+        "explanation": "직선 공격의 startMs를 275ms로 늦추어 도넛 공격과 피해 구간이 최소 1ms 이상 겹치게 하였으며, 도넛의 예고 시간을 460ms로 조정하여 안전한 무피격 경로를 확보하였습니다.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "donut": 1,
+              "line": 1
+            },
+            "damage": 45,
+            "durationMs": 1200
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "donut": 1,
+              "line": 1
+            },
+            "damage": 45,
+            "durationMs": 1775
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 575,
+            "types": {
+              "donut": 0,
+              "line": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 3305.86,
+        "tokens": {
+          "input_tokens": 3378,
+          "output_tokens": 185,
+          "total_tokens": 3563
+        },
+        "validationMs": 16.456,
+        "cumulativeMs": 13093.82,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "PASS"
+      }
+    ]
+  },
+  "A": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 1000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 150,
+              "durationMs": 1050,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 200,
+                "endMs": 1200,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 45
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 200,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1,
+                2
+              ],
+              "timeMs": 200,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 200,
+              "safeRatio": 0.012522361359570633,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 6.286
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2358.43,
+        "tokens": {
+          "input_tokens": 1445,
+          "output_tokens": 115,
+          "total_tokens": 1560
+        },
+        "validationMs": 6.286,
+        "cumulativeMs": 2366.76,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL"
+      }
+    ],
+    "initial": {
+      "version": 1,
+      "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 200,
+          "durationMs": 1000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "radius": 500,
+          "innerRadius": 70
+        },
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 150,
+          "durationMs": 1050,
+          "damage": 25,
+          "x": 400,
+          "y": 240,
+          "length": 600,
+          "width": 160,
+          "direction": 0
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 200,
+          "durationMs": 1000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "radius": 500,
+          "innerRadius": 70
+        },
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 150,
+          "durationMs": 1050,
+          "damage": 25,
+          "x": 400,
+          "y": 240,
+          "length": 600,
+          "width": 160,
+          "direction": 0
+        }
+      ]
+    },
+    "status": "FAIL",
+    "reason": "FAIL",
+    "elapsedMs": 2366.76,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "source": "openai"
+  },
+  "updated": "2026-12-19T17:03:52.560101+00:00",
+  "B": {
+    "state": "FAILED",
+    "reason": "REPAIR_LIMIT",
+    "status": "FAIL",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "overlap",
+        "overlapMs": 1,
+        "attacks": [
+          {
+            "type": "donut",
+            "x": 400,
+            "y": 240,
+            "innerRadius": 70,
+            "radius": 500
+          },
+          {
+            "type": "line",
+            "width": 160
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": []
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "FAIL",
+      "elapsedMs": 2366.76,
+      "tokens": {
+        "input_tokens": 1445,
+        "output_tokens": 115,
+        "total_tokens": 1560
+      },
+      "validationMs": 6.286,
+      "attempt": 0
+    },
+    "difficulty": "hard",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 200,
+          "durationMs": 1000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "radius": 500,
+          "innerRadius": 70
+        },
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 150,
+          "durationMs": 1050,
+          "damage": 25,
+          "x": 400,
+          "y": 240,
+          "length": 600,
+          "width": 160,
+          "direction": 0
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 200,
+          "durationMs": 1000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "radius": 500,
+          "innerRadius": 70
+        },
+        {
+          "type": "line",
+          "startMs": 150,
+          "warningMs": 100,
+          "durationMs": 950,
+          "damage": 25,
+          "x": 400,
+          "y": 240,
+          "length": 600,
+          "width": 160,
+          "direction": 0
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 3,
+    "llmCalls": 4,
+    "elapsedMs": 10645.96,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 1000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 150,
+              "durationMs": 1050,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 200,
+                "endMs": 1200,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 45
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 200,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1,
+                2
+              ],
+              "timeMs": 200,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 200,
+              "safeRatio": 0.012522361359570633,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 6.286
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2358.43,
+        "tokens": {
+          "input_tokens": 1445,
+          "output_tokens": 115,
+          "total_tokens": 1560
+        },
+        "validationMs": 6.286,
+        "cumulativeMs": 2366.76,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL"
+      },
+      {
+        "attempt": 1,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 1000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 150,
+              "durationMs": 1050,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 1000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 50,
+              "warningMs": 200,
+              "durationMs": 950,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 250,
+                "endMs": 1200,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 45
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 200,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 50,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 200,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 200,
+              "safeRatio": 0.030411449016100156,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 3.846
+        },
+        "changes": [
+          {
+            "attackId": 2,
+            "field": "durationMs",
+            "before": 1050,
+            "after": 950
+          },
+          {
+            "attackId": 2,
+            "field": "startMs",
+            "before": 0,
+            "after": 50
+          },
+          {
+            "attackId": 2,
+            "field": "warningMs",
+            "before": 150,
+            "after": 200
+          }
+        ],
+        "explanation": "직선 공격의 예고 시작 시간을 50ms로 조정하여 도넛 공격과 피해 구간이 최소 1ms 이상 겹치도록 수정함.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "donut": 1,
+              "line": 1
+            },
+            "damage": 45,
+            "durationMs": 1200
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "donut": 1,
+              "line": 1
+            },
+            "damage": 45,
+            "durationMs": 1200
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 0,
+            "types": {
+              "donut": 0,
+              "line": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 2555.77,
+        "tokens": {
+          "input_tokens": 1862,
+          "output_tokens": 157,
+          "total_tokens": 2019
+        },
+        "validationMs": 3.846,
+        "cumulativeMs": 4928.33,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "FAIL"
+      },
+      {
+        "attempt": 2,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 1000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 50,
+              "warningMs": 200,
+              "durationMs": 950,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 1000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 150,
+              "warningMs": 100,
+              "durationMs": 900,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 250,
+                "endMs": 1150,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 45
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 200,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 150,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 200,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 200,
+              "safeRatio": 0.030411449016100156,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 4.645
+        },
+        "changes": [
+          {
+            "attackId": 2,
+            "field": "durationMs",
+            "before": 950,
+            "after": 900
+          },
+          {
+            "attackId": 2,
+            "field": "startMs",
+            "before": 50,
+            "after": 150
+          },
+          {
+            "attackId": 2,
+            "field": "warningMs",
+            "before": 200,
+            "after": 100
+          }
+        ],
+        "explanation": "두 공격의 피해 지속 시간이 1ms 이상 겹치도록 직선 공격 startMs를 150, warningMs를 100으로 최소 조정하여 충돌 조건을 만족시켰습니다.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "donut": 1,
+              "line": 1
+            },
+            "damage": 45,
+            "durationMs": 1200
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "donut": 1,
+              "line": 1
+            },
+            "damage": 45,
+            "durationMs": 1200
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 0,
+            "types": {
+              "donut": 0,
+              "line": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 2648.83,
+        "tokens": {
+          "input_tokens": 2015,
+          "output_tokens": 164,
+          "total_tokens": 2179
+        },
+        "validationMs": 4.645,
+        "cumulativeMs": 7588.86,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "FAIL"
+      },
+      {
+        "attempt": 3,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 1000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 150,
+              "warningMs": 100,
+              "durationMs": 900,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "안쪽 원형 도넛과 폭 넓은 직선 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 1000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 500,
+              "innerRadius": 70
+            },
+            {
+              "type": "line",
+              "startMs": 150,
+              "warningMs": 100,
+              "durationMs": 950,
+              "damage": 25,
+              "x": 400,
+              "y": 240,
+              "length": 600,
+              "width": 160,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 250,
+                "endMs": 1200,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 45
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 200,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 150,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 200,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 200,
+              "safeRatio": 0.030411449016100156,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 3.833
+        },
+        "changes": [
+          {
+            "attackId": 2,
+            "field": "durationMs",
+            "before": 900,
+            "after": 950
+          }
+        ],
+        "explanation": "라인 공격의 예고 시간과 지속 시간을 조정하여 도넛 공격과 피해 구간이 최소 1ms 이상 겹치도록 수정함.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "donut": 1,
+              "line": 1
+            },
+            "damage": 45,
+            "durationMs": 1200
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "donut": 1,
+              "line": 1
+            },
+            "damage": 45,
+            "durationMs": 1200
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 0,
+            "types": {
+              "donut": 0,
+              "line": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 3040.28,
+        "tokens": {
+          "input_tokens": 2169,
+          "output_tokens": 154,
+          "total_tokens": 2323
+        },
+        "validationMs": 3.833,
+        "cumulativeMs": 10640.95,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "FAIL"
+      }
+    ]
+  }
+}

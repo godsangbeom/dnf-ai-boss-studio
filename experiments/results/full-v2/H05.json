@@ -1,0 +1,782 @@
+{
+  "id": "H05",
+  "difficulty": "hard",
+  "group": "general",
+  "D": {
+    "state": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "status": "UNKNOWN",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 3,
+        "timing": "sequence",
+        "attacks": [
+          {
+            "type": "line",
+            "width": 60
+          },
+          {
+            "type": "donut"
+          },
+          {
+            "type": "circle"
+          },
+          {
+            "type": "circle",
+            "damage": 30
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": [
+        "공격별 유형 대응 불명확"
+      ]
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "UNKNOWN",
+      "elapsedMs": 2473.56,
+      "tokens": {
+        "input_tokens": 1431,
+        "output_tokens": 151,
+        "total_tokens": 1582
+      },
+      "validationMs": 5.652,
+      "attempt": 0
+    },
+    "difficulty": "hard",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "강렬한 직선과 도넛, 마지막 폭발 원형 공격",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 200,
+          "durationMs": 800,
+          "damage": 20,
+          "x": 400,
+          "y": 130,
+          "length": 400,
+          "width": 60,
+          "direction": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 1000,
+          "warningMs": 300,
+          "durationMs": 700,
+          "damage": 25,
+          "x": 400,
+          "y": 130,
+          "radius": 150,
+          "innerRadius": 60
+        },
+        {
+          "type": "circle",
+          "startMs": 2000,
+          "warningMs": 300,
+          "durationMs": 900,
+          "damage": 30,
+          "x": 400,
+          "y": 130,
+          "radius": 100
+        }
+      ]
+    },
+    "final": null,
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 2476.69,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "강렬한 직선과 도넛, 마지막 폭발 원형 공격",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 800,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "length": 400,
+              "width": 60,
+              "direction": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 1000,
+              "warningMs": 300,
+              "durationMs": 700,
+              "damage": 25,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "innerRadius": 60
+            },
+            {
+              "type": "circle",
+              "startMs": 2000,
+              "warningMs": 300,
+              "durationMs": 900,
+              "damage": 30,
+              "x": 400,
+              "y": 130,
+              "radius": 100
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 200,
+          "attackIds": [
+            1,
+            2,
+            3
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 1000,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                3
+              ],
+              "timeMs": 2000,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 200,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 200,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 5.652
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 2465.81,
+        "tokens": {
+          "input_tokens": 1431,
+          "output_tokens": 151,
+          "total_tokens": 1582
+        },
+        "validationMs": 5.652,
+        "cumulativeMs": 2473.56,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": [
+            {
+              "field": "type",
+              "expected": "circle",
+              "actual": null,
+              "attackId": 4
+            },
+            {
+              "field": "damage",
+              "expected": 30,
+              "actual": null,
+              "attackId": 4
+            }
+          ]
+        },
+        "status": "UNKNOWN"
+      }
+    ]
+  },
+  "A": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "강렬한 직선과 도넛, 마지막 폭발 원형 공격",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 800,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "length": 400,
+              "width": 60,
+              "direction": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 1000,
+              "warningMs": 300,
+              "durationMs": 700,
+              "damage": 25,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "innerRadius": 60
+            },
+            {
+              "type": "circle",
+              "startMs": 2000,
+              "warningMs": 300,
+              "durationMs": 900,
+              "damage": 30,
+              "x": 400,
+              "y": 130,
+              "radius": 100
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 200,
+          "attackIds": [
+            1,
+            2,
+            3
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 1000,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                3
+              ],
+              "timeMs": 2000,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 200,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 200,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 5.652
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 2465.81,
+        "tokens": {
+          "input_tokens": 1431,
+          "output_tokens": 151,
+          "total_tokens": 1582
+        },
+        "validationMs": 5.652,
+        "cumulativeMs": 2473.56,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": [
+            {
+              "field": "type",
+              "expected": "circle",
+              "actual": null,
+              "attackId": 4
+            },
+            {
+              "field": "damage",
+              "expected": 30,
+              "actual": null,
+              "attackId": 4
+            }
+          ]
+        },
+        "status": "UNKNOWN"
+      }
+    ],
+    "initial": {
+      "version": 1,
+      "name": "강렬한 직선과 도넛, 마지막 폭발 원형 공격",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 200,
+          "durationMs": 800,
+          "damage": 20,
+          "x": 400,
+          "y": 130,
+          "length": 400,
+          "width": 60,
+          "direction": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 1000,
+          "warningMs": 300,
+          "durationMs": 700,
+          "damage": 25,
+          "x": 400,
+          "y": 130,
+          "radius": 150,
+          "innerRadius": 60
+        },
+        {
+          "type": "circle",
+          "startMs": 2000,
+          "warningMs": 300,
+          "durationMs": 900,
+          "damage": 30,
+          "x": 400,
+          "y": 130,
+          "radius": 100
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "강렬한 직선과 도넛, 마지막 폭발 원형 공격",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 200,
+          "durationMs": 800,
+          "damage": 20,
+          "x": 400,
+          "y": 130,
+          "length": 400,
+          "width": 60,
+          "direction": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 1000,
+          "warningMs": 300,
+          "durationMs": 700,
+          "damage": 25,
+          "x": 400,
+          "y": 130,
+          "radius": 150,
+          "innerRadius": 60
+        },
+        {
+          "type": "circle",
+          "startMs": 2000,
+          "warningMs": 300,
+          "durationMs": 900,
+          "damage": 30,
+          "x": 400,
+          "y": 130,
+          "radius": 100
+        }
+      ]
+    },
+    "status": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "elapsedMs": 2473.56,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "source": "openai"
+  },
+  "updated": "2026-12-19T17:03:44.273203+00:00",
+  "B": {
+    "state": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "status": "UNKNOWN",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 3,
+        "timing": "sequence",
+        "attacks": [
+          {
+            "type": "line",
+            "width": 60
+          },
+          {
+            "type": "donut"
+          },
+          {
+            "type": "circle"
+          },
+          {
+            "type": "circle",
+            "damage": 30
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": [
+        "공격별 유형 대응 불명확"
+      ]
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "UNKNOWN",
+      "elapsedMs": 2473.56,
+      "tokens": {
+        "input_tokens": 1431,
+        "output_tokens": 151,
+        "total_tokens": 1582
+      },
+      "validationMs": 5.652,
+      "attempt": 0
+    },
+    "difficulty": "hard",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "강렬한 직선과 도넛, 마지막 폭발 원형 공격",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 200,
+          "durationMs": 800,
+          "damage": 20,
+          "x": 400,
+          "y": 130,
+          "length": 400,
+          "width": 60,
+          "direction": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 1000,
+          "warningMs": 300,
+          "durationMs": 700,
+          "damage": 25,
+          "x": 400,
+          "y": 130,
+          "radius": 150,
+          "innerRadius": 60
+        },
+        {
+          "type": "circle",
+          "startMs": 2000,
+          "warningMs": 300,
+          "durationMs": 900,
+          "damage": 30,
+          "x": 400,
+          "y": 130,
+          "radius": 100
+        }
+      ]
+    },
+    "final": null,
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 2473.79,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "강렬한 직선과 도넛, 마지막 폭발 원형 공격",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 800,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "length": 400,
+              "width": 60,
+              "direction": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 1000,
+              "warningMs": 300,
+              "durationMs": 700,
+              "damage": 25,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "innerRadius": 60
+            },
+            {
+              "type": "circle",
+              "startMs": 2000,
+              "warningMs": 300,
+              "durationMs": 900,
+              "damage": 30,
+              "x": 400,
+              "y": 130,
+              "radius": 100
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 200,
+          "attackIds": [
+            1,
+            2,
+            3
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 1000,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                3
+              ],
+              "timeMs": 2000,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 200,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 200,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 5.652
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 2465.81,
+        "tokens": {
+          "input_tokens": 1431,
+          "output_tokens": 151,
+          "total_tokens": 1582
+        },
+        "validationMs": 5.652,
+        "cumulativeMs": 2473.56,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": [
+            {
+              "field": "type",
+              "expected": "circle",
+              "actual": null,
+              "attackId": 4
+            },
+            {
+              "field": "damage",
+              "expected": 30,
+              "actual": null,
+              "attackId": 4
+            }
+          ]
+        },
+        "status": "UNKNOWN"
+      }
+    ]
+  }
+}

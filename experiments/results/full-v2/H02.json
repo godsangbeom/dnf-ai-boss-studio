@@ -1,0 +1,1125 @@
+{
+  "id": "H02",
+  "difficulty": "hard",
+  "group": "general",
+  "D": {
+    "state": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "status": "UNKNOWN",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "sequence",
+        "attacks": [
+          {
+            "type": "donut",
+            "innerRadius": 150
+          },
+          {
+            "type": "donut"
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": [
+        "innerRadius 적용 대상 불명확",
+        "해석되지 않은 수치"
+      ]
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "UNKNOWN",
+      "elapsedMs": 2392.04,
+      "tokens": {
+        "input_tokens": 1414,
+        "output_tokens": 115,
+        "total_tokens": 1529
+      },
+      "validationMs": 16.879,
+      "attempt": 0
+    },
+    "difficulty": "hard",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "안쪽 반경 150px 외부 100px 도넛 연속 공격",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 400,
+          "durationMs": 600,
+          "damage": 15,
+          "x": 400,
+          "y": 130,
+          "radius": 250,
+          "innerRadius": 150
+        },
+        {
+          "type": "donut",
+          "startMs": 1000,
+          "warningMs": 400,
+          "durationMs": 600,
+          "damage": 30,
+          "x": 400,
+          "y": 130,
+          "radius": 100,
+          "innerRadius": 50
+        }
+      ]
+    },
+    "final": null,
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 2395.63,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "안쪽 반경 150px 외부 100px 도넛 연속 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 400,
+              "durationMs": 600,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "radius": 250,
+              "innerRadius": 150
+            },
+            {
+              "type": "donut",
+              "startMs": 1000,
+              "warningMs": 400,
+              "durationMs": 600,
+              "damage": 30,
+              "x": 400,
+              "y": 130,
+              "radius": 100,
+              "innerRadius": 50
+            }
+          ]
+        },
+        "validation": {
+          "status": "PASS",
+          "difficulty": "hard",
+          "static": {
+            "status": "PASS",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [],
+          "issues": [],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.024150268336314847
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.04114490161001789
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.061717352415026835
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.0742397137745975
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.08676207513416816
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.10107334525939177
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.11717352415026834
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.16100178890876565
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.20840787119856888
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.259391771019678
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.313953488372093
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.37119856887298747
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.43112701252236135
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.48389982110912344
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.535778175313059
+            },
+            {
+              "timeMs": 2000,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.535778175313059
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400.0,
+              "y": 378.0000000000007,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 220,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 330,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400.0,
+              "y": 378.0000000000007,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 1320,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 1430,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2000,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 16.879
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 2373.03,
+        "tokens": {
+          "input_tokens": 1414,
+          "output_tokens": 115,
+          "total_tokens": 1529
+        },
+        "validationMs": 16.879,
+        "cumulativeMs": 2392.04,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": []
+        },
+        "status": "UNKNOWN"
+      }
+    ]
+  },
+  "A": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "안쪽 반경 150px 외부 100px 도넛 연속 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 400,
+              "durationMs": 600,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "radius": 250,
+              "innerRadius": 150
+            },
+            {
+              "type": "donut",
+              "startMs": 1000,
+              "warningMs": 400,
+              "durationMs": 600,
+              "damage": 30,
+              "x": 400,
+              "y": 130,
+              "radius": 100,
+              "innerRadius": 50
+            }
+          ]
+        },
+        "validation": {
+          "status": "PASS",
+          "difficulty": "hard",
+          "static": {
+            "status": "PASS",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [],
+          "issues": [],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.024150268336314847
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.04114490161001789
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.061717352415026835
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.0742397137745975
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.08676207513416816
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.10107334525939177
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.11717352415026834
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.16100178890876565
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.20840787119856888
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.259391771019678
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.313953488372093
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.37119856887298747
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.43112701252236135
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.48389982110912344
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.535778175313059
+            },
+            {
+              "timeMs": 2000,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.535778175313059
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400.0,
+              "y": 378.0000000000007,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 220,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 330,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400.0,
+              "y": 378.0000000000007,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 1320,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 1430,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2000,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 16.879
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 2373.03,
+        "tokens": {
+          "input_tokens": 1414,
+          "output_tokens": 115,
+          "total_tokens": 1529
+        },
+        "validationMs": 16.879,
+        "cumulativeMs": 2392.04,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": []
+        },
+        "status": "UNKNOWN"
+      }
+    ],
+    "initial": {
+      "version": 1,
+      "name": "안쪽 반경 150px 외부 100px 도넛 연속 공격",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 400,
+          "durationMs": 600,
+          "damage": 15,
+          "x": 400,
+          "y": 130,
+          "radius": 250,
+          "innerRadius": 150
+        },
+        {
+          "type": "donut",
+          "startMs": 1000,
+          "warningMs": 400,
+          "durationMs": 600,
+          "damage": 30,
+          "x": 400,
+          "y": 130,
+          "radius": 100,
+          "innerRadius": 50
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "안쪽 반경 150px 외부 100px 도넛 연속 공격",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 400,
+          "durationMs": 600,
+          "damage": 15,
+          "x": 400,
+          "y": 130,
+          "radius": 250,
+          "innerRadius": 150
+        },
+        {
+          "type": "donut",
+          "startMs": 1000,
+          "warningMs": 400,
+          "durationMs": 600,
+          "damage": 30,
+          "x": 400,
+          "y": 130,
+          "radius": 100,
+          "innerRadius": 50
+        }
+      ]
+    },
+    "status": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "elapsedMs": 2392.04,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "source": "openai"
+  },
+  "updated": "2026-12-19T17:03:35.709940+00:00",
+  "B": {
+    "state": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "status": "UNKNOWN",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "sequence",
+        "attacks": [
+          {
+            "type": "donut",
+            "innerRadius": 150
+          },
+          {
+            "type": "donut"
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": [
+        "innerRadius 적용 대상 불명확",
+        "해석되지 않은 수치"
+      ]
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "UNKNOWN",
+      "elapsedMs": 2392.04,
+      "tokens": {
+        "input_tokens": 1414,
+        "output_tokens": 115,
+        "total_tokens": 1529
+      },
+      "validationMs": 16.879,
+      "attempt": 0
+    },
+    "difficulty": "hard",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "안쪽 반경 150px 외부 100px 도넛 연속 공격",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 400,
+          "durationMs": 600,
+          "damage": 15,
+          "x": 400,
+          "y": 130,
+          "radius": 250,
+          "innerRadius": 150
+        },
+        {
+          "type": "donut",
+          "startMs": 1000,
+          "warningMs": 400,
+          "durationMs": 600,
+          "damage": 30,
+          "x": 400,
+          "y": 130,
+          "radius": 100,
+          "innerRadius": 50
+        }
+      ]
+    },
+    "final": null,
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 2392.34,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "안쪽 반경 150px 외부 100px 도넛 연속 공격",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 400,
+              "durationMs": 600,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "radius": 250,
+              "innerRadius": 150
+            },
+            {
+              "type": "donut",
+              "startMs": 1000,
+              "warningMs": 400,
+              "durationMs": 600,
+              "damage": 30,
+              "x": 400,
+              "y": 130,
+              "radius": 100,
+              "innerRadius": 50
+            }
+          ]
+        },
+        "validation": {
+          "status": "PASS",
+          "difficulty": "hard",
+          "static": {
+            "status": "PASS",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [],
+          "issues": [],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.024150268336314847
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.04114490161001789
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.061717352415026835
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.0742397137745975
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.08676207513416816
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.7003577817531306,
+              "reachableRatio": 0.10107334525939177
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.11717352415026834
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.16100178890876565
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.20840787119856888
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.259391771019678
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.313953488372093
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.37119856887298747
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.43112701252236135
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.48389982110912344
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.9105545617173524,
+              "reachableRatio": 0.535778175313059
+            },
+            {
+              "timeMs": 2000,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.535778175313059
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400.0,
+              "y": 378.0000000000007,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 220,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 330,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400.0,
+              "y": 396.00000000000136,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400.0,
+              "y": 378.0000000000007,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 1320,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 1430,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2000,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 16.879
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 2373.03,
+        "tokens": {
+          "input_tokens": 1414,
+          "output_tokens": 115,
+          "total_tokens": 1529
+        },
+        "validationMs": 16.879,
+        "cumulativeMs": 2392.04,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": []
+        },
+        "status": "UNKNOWN"
+      }
+    ]
+  }
+}

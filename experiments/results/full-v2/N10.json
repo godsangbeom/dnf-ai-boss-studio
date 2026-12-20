@@ -1,0 +1,1211 @@
+{
+  "id": "N10",
+  "difficulty": "normal",
+  "group": "challenge",
+  "D": {
+    "state": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "status": "UNKNOWN",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 3,
+        "timing": "overlap",
+        "overlapMs": 1,
+        "attacks": [
+          {
+            "type": "donut"
+          },
+          {
+            "type": "sector"
+          },
+          {
+            "type": "circle",
+            "radius": 150
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": [
+        "해석되지 않은 수치"
+      ]
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "UNKNOWN",
+      "elapsedMs": 3083.75,
+      "tokens": {
+        "input_tokens": 1426,
+        "output_tokens": 151,
+        "total_tokens": 1577
+      },
+      "validationMs": 22.85,
+      "attempt": 0
+    },
+    "difficulty": "normal",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "도넛과 부채꼴과 원의 피해시간 겹침 패턴",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 800,
+          "durationMs": 700,
+          "damage": 15,
+          "x": 400,
+          "y": 130,
+          "radius": 200,
+          "innerRadius": 100
+        },
+        {
+          "type": "sector",
+          "startMs": 400,
+          "warningMs": 400,
+          "durationMs": 700,
+          "damage": 20,
+          "x": 400,
+          "y": 130,
+          "radius": 150,
+          "direction": 30,
+          "angle": 200
+        },
+        {
+          "type": "circle",
+          "startMs": 600,
+          "warningMs": 600,
+          "durationMs": 500,
+          "damage": 25,
+          "x": 400,
+          "y": 130,
+          "radius": 150
+        }
+      ]
+    },
+    "final": null,
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 3087.44,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "도넛과 부채꼴과 원의 피해시간 겹침 패턴",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 800,
+              "durationMs": 700,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "radius": 200,
+              "innerRadius": 100
+            },
+            {
+              "type": "sector",
+              "startMs": 400,
+              "warningMs": 400,
+              "durationMs": 700,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "direction": 30,
+              "angle": 200
+            },
+            {
+              "type": "circle",
+              "startMs": 600,
+              "warningMs": 600,
+              "durationMs": 500,
+              "damage": 25,
+              "x": 400,
+              "y": 130,
+              "radius": 150
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "normal",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 800,
+                "endMs": 1200,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 35
+              },
+              {
+                "startMs": 1200,
+                "endMs": 1500,
+                "attackIds": [
+                  1,
+                  2,
+                  3
+                ],
+                "potentialDamage": 60
+              }
+            ],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            2
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 400,
+              "message": "예고 시간 부족",
+              "suggestion": "600ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.701252236135957,
+              "reachableRatio": 0.13416815742397137
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.701252236135957,
+              "reachableRatio": 0.1556350626118068
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.701252236135957,
+              "reachableRatio": 0.17889087656529518
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.6779964221824687,
+              "reachableRatio": 0.2039355992844365
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.6779964221824687,
+              "reachableRatio": 0.23255813953488372
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.6779964221824687,
+              "reachableRatio": 0.2629695885509839
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.7942754919499105,
+              "reachableRatio": 0.29695885509839
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.7942754919499105,
+              "reachableRatio": 0.37119856887298747
+            },
+            {
+              "timeMs": 1700,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.37119856887298747
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1700,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 22.85
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 3058.57,
+        "tokens": {
+          "input_tokens": 1426,
+          "output_tokens": 151,
+          "total_tokens": 1577
+        },
+        "validationMs": 22.85,
+        "cumulativeMs": 3083.75,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": []
+        },
+        "status": "UNKNOWN"
+      }
+    ]
+  },
+  "A": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "도넛과 부채꼴과 원의 피해시간 겹침 패턴",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 800,
+              "durationMs": 700,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "radius": 200,
+              "innerRadius": 100
+            },
+            {
+              "type": "sector",
+              "startMs": 400,
+              "warningMs": 400,
+              "durationMs": 700,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "direction": 30,
+              "angle": 200
+            },
+            {
+              "type": "circle",
+              "startMs": 600,
+              "warningMs": 600,
+              "durationMs": 500,
+              "damage": 25,
+              "x": 400,
+              "y": 130,
+              "radius": 150
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "normal",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 800,
+                "endMs": 1200,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 35
+              },
+              {
+                "startMs": 1200,
+                "endMs": 1500,
+                "attackIds": [
+                  1,
+                  2,
+                  3
+                ],
+                "potentialDamage": 60
+              }
+            ],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            2
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 400,
+              "message": "예고 시간 부족",
+              "suggestion": "600ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.701252236135957,
+              "reachableRatio": 0.13416815742397137
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.701252236135957,
+              "reachableRatio": 0.1556350626118068
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.701252236135957,
+              "reachableRatio": 0.17889087656529518
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.6779964221824687,
+              "reachableRatio": 0.2039355992844365
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.6779964221824687,
+              "reachableRatio": 0.23255813953488372
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.6779964221824687,
+              "reachableRatio": 0.2629695885509839
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.7942754919499105,
+              "reachableRatio": 0.29695885509839
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.7942754919499105,
+              "reachableRatio": 0.37119856887298747
+            },
+            {
+              "timeMs": 1700,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.37119856887298747
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1700,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 22.85
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 3058.57,
+        "tokens": {
+          "input_tokens": 1426,
+          "output_tokens": 151,
+          "total_tokens": 1577
+        },
+        "validationMs": 22.85,
+        "cumulativeMs": 3083.75,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": []
+        },
+        "status": "UNKNOWN"
+      }
+    ],
+    "initial": {
+      "version": 1,
+      "name": "도넛과 부채꼴과 원의 피해시간 겹침 패턴",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 800,
+          "durationMs": 700,
+          "damage": 15,
+          "x": 400,
+          "y": 130,
+          "radius": 200,
+          "innerRadius": 100
+        },
+        {
+          "type": "sector",
+          "startMs": 400,
+          "warningMs": 400,
+          "durationMs": 700,
+          "damage": 20,
+          "x": 400,
+          "y": 130,
+          "radius": 150,
+          "direction": 30,
+          "angle": 200
+        },
+        {
+          "type": "circle",
+          "startMs": 600,
+          "warningMs": 600,
+          "durationMs": 500,
+          "damage": 25,
+          "x": 400,
+          "y": 130,
+          "radius": 150
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "도넛과 부채꼴과 원의 피해시간 겹침 패턴",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 800,
+          "durationMs": 700,
+          "damage": 15,
+          "x": 400,
+          "y": 130,
+          "radius": 200,
+          "innerRadius": 100
+        },
+        {
+          "type": "sector",
+          "startMs": 400,
+          "warningMs": 400,
+          "durationMs": 700,
+          "damage": 20,
+          "x": 400,
+          "y": 130,
+          "radius": 150,
+          "direction": 30,
+          "angle": 200
+        },
+        {
+          "type": "circle",
+          "startMs": 600,
+          "warningMs": 600,
+          "durationMs": 500,
+          "damage": 25,
+          "x": 400,
+          "y": 130,
+          "radius": 150
+        }
+      ]
+    },
+    "status": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "elapsedMs": 3083.75,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "source": "openai"
+  },
+  "updated": "2026-12-19T17:03:35.699181+00:00",
+  "B": {
+    "state": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "status": "UNKNOWN",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 3,
+        "timing": "overlap",
+        "overlapMs": 1,
+        "attacks": [
+          {
+            "type": "donut"
+          },
+          {
+            "type": "sector"
+          },
+          {
+            "type": "circle",
+            "radius": 150
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": [
+        "해석되지 않은 수치"
+      ]
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "UNKNOWN",
+      "elapsedMs": 3083.75,
+      "tokens": {
+        "input_tokens": 1426,
+        "output_tokens": 151,
+        "total_tokens": 1577
+      },
+      "validationMs": 22.85,
+      "attempt": 0
+    },
+    "difficulty": "normal",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "도넛과 부채꼴과 원의 피해시간 겹침 패턴",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 800,
+          "durationMs": 700,
+          "damage": 15,
+          "x": 400,
+          "y": 130,
+          "radius": 200,
+          "innerRadius": 100
+        },
+        {
+          "type": "sector",
+          "startMs": 400,
+          "warningMs": 400,
+          "durationMs": 700,
+          "damage": 20,
+          "x": 400,
+          "y": 130,
+          "radius": 150,
+          "direction": 30,
+          "angle": 200
+        },
+        {
+          "type": "circle",
+          "startMs": 600,
+          "warningMs": 600,
+          "durationMs": 500,
+          "damage": 25,
+          "x": 400,
+          "y": 130,
+          "radius": 150
+        }
+      ]
+    },
+    "final": null,
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 3084.12,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "도넛과 부채꼴과 원의 피해시간 겹침 패턴",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 800,
+              "durationMs": 700,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "radius": 200,
+              "innerRadius": 100
+            },
+            {
+              "type": "sector",
+              "startMs": 400,
+              "warningMs": 400,
+              "durationMs": 700,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "direction": 30,
+              "angle": 200
+            },
+            {
+              "type": "circle",
+              "startMs": 600,
+              "warningMs": 600,
+              "durationMs": 500,
+              "damage": 25,
+              "x": 400,
+              "y": 130,
+              "radius": 150
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "normal",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 800,
+                "endMs": 1200,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 35
+              },
+              {
+                "startMs": 1200,
+                "endMs": 1500,
+                "attackIds": [
+                  1,
+                  2,
+                  3
+                ],
+                "potentialDamage": 60
+              }
+            ],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            2
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 400,
+              "message": "예고 시간 부족",
+              "suggestion": "600ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.701252236135957,
+              "reachableRatio": 0.13416815742397137
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.701252236135957,
+              "reachableRatio": 0.1556350626118068
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.701252236135957,
+              "reachableRatio": 0.17889087656529518
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.6779964221824687,
+              "reachableRatio": 0.2039355992844365
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.6779964221824687,
+              "reachableRatio": 0.23255813953488372
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.6779964221824687,
+              "reachableRatio": 0.2629695885509839
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.7942754919499105,
+              "reachableRatio": 0.29695885509839
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.7942754919499105,
+              "reachableRatio": 0.37119856887298747
+            },
+            {
+              "timeMs": 1700,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.37119856887298747
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1700,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 22.85
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 3058.57,
+        "tokens": {
+          "input_tokens": 1426,
+          "output_tokens": 151,
+          "total_tokens": 1577
+        },
+        "validationMs": 22.85,
+        "cumulativeMs": 3083.75,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": []
+        },
+        "status": "UNKNOWN"
+      }
+    ]
+  }
+}

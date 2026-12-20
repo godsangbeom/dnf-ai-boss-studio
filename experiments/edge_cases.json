@@ -1,0 +1,5 @@
+[
+  {"id":"T01","difficulty":"easy","group":"tracking","types":["tracking"],"count":1,"requirements":{"timing":"sequence","fields":[{"lockMs":300}]},"prompt":"플레이어를 추적하는 원형 공격 한 개만 만들고 발동 300ms 전에 위치를 고정해 줘."},
+  {"id":"T02","difficulty":"normal","group":"tracking","types":["tracking"],"count":1,"requirements":{"timing":"sequence","fields":[{"lockMs":400}]},"prompt":"플레이어를 추적하는 원형 공격 한 개만 만들고 발동 400ms 전에 위치를 고정해 줘."},
+  {"id":"T03","difficulty":"hard","group":"tracking","types":["tracking"],"count":1,"requirements":{"timing":"sequence","fields":[{"lockMs":500}]},"prompt":"플레이어를 추적하는 원형 공격 한 개만 만들고 발동 500ms 전에 위치를 고정해 줘."}
+]

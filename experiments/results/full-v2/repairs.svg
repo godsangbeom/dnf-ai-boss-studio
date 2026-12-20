@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 558" width="920" height="558">
+<rect width="100%" height="100%" fill="#101927"/>
+<g fill="#eaf3ff" font-family="Malgun Gothic, sans-serif" font-size="16">
+<text x="30" y="34" fill="#62e5c9">OPENAI · gpt-4.1-mini   /   full-v2</text>
+<text x="30" y="72" font-size="25" font-weight="bold">수정 횟수별 성공 건수</text>
+<text x="30" y="101" fill="#b3c4db">A 단순 생성     D 검증 피드백 + 후보 탐색     B 무피드백 재시도</text>
+<text x="30" y="137">수정 0회 · A (n=30)</text>
+<rect x="292" y="124" width="464" height="13" rx="4" fill="#23334c"/>
+<rect x="292" y="124" width="77.33333333333333" height="13" rx="4" fill="#8db8ff"/>
+<text x="885" y="137" text-anchor="end" fill="#8db8ff">1</text>
+<text x="30" y="171">수정 0회 · D (n=30)</text>
+<rect x="292" y="158" width="464" height="13" rx="4" fill="#23334c"/>
+<rect x="292" y="158" width="77.33333333333333" height="13" rx="4" fill="#62e5c9"/>
+<text x="885" y="171" text-anchor="end" fill="#62e5c9">1</text>
+<text x="30" y="205">수정 0회 · B (n=30)</text>
+<rect x="292" y="192" width="464" height="13" rx="4" fill="#23334c"/>
+<rect x="292" y="192" width="77.33333333333333" height="13" rx="4" fill="#ffbb75"/>
+<text x="885" y="205" text-anchor="end" fill="#ffbb75">1</text>
+<text x="30" y="239">수정 1회 · A (n=30)</text>
+<rect x="292" y="226" width="464" height="13" rx="4" fill="#23334c"/>
+<rect x="292" y="226" width="0.0" height="13" rx="4" fill="#8db8ff"/>
+<text x="885" y="239" text-anchor="end" fill="#8db8ff">0</text>
+<text x="30" y="273">수정 1회 · D (n=30)</text>
+<rect x="292" y="260" width="464" height="13" rx="4" fill="#23334c"/>
+<rect x="292" y="260" width="464.0" height="13" rx="4" fill="#62e5c9"/>
+<text x="885" y="273" text-anchor="end" fill="#62e5c9">6</text>
+<text x="30" y="307">수정 1회 · B (n=30)</text>
+<rect x="292" y="294" width="464" height="13" rx="4" fill="#23334c"/>
+<rect x="292" y="294" width="0.0" height="13" rx="4" fill="#ffbb75"/>
+<text x="885" y="307" text-anchor="end" fill="#ffbb75">0</text>
+<text x="30" y="341">수정 2회 · A (n=30)</text>
+<rect x="292" y="328" width="464" height="13" rx="4" fill="#23334c"/>
+<rect x="292" y="328" width="0.0" height="13" rx="4" fill="#8db8ff"/>
+<text x="885" y="341" text-anchor="end" fill="#8db8ff">0</text>
+<text x="30" y="375">수정 2회 · D (n=30)</text>
+<rect x="292" y="362" width="464" height="13" rx="4" fill="#23334c"/>
+<rect x="292" y="362" width="77.33333333333333" height="13" rx="4" fill="#62e5c9"/>
+<text x="885" y="375" text-anchor="end" fill="#62e5c9">1</text>
+<text x="30" y="409">수정 2회 · B (n=30)</text>
+<rect x="292" y="396" width="464" height="13" rx="4" fill="#23334c"/>
+<rect x="292" y="396" width="0.0" height="13" rx="4" fill="#ffbb75"/>
+<text x="885" y="409" text-anchor="end" fill="#ffbb75">0</text>
+<text x="30" y="443">수정 3회 · A (n=30)</text>
+<rect x="292" y="430" width="464" height="13" rx="4" fill="#23334c"/>
+<rect x="292" y="430" width="0.0" height="13" rx="4" fill="#8db8ff"/>
+<text x="885" y="443" text-anchor="end" fill="#8db8ff">0</text>
+<text x="30" y="477">수정 3회 · D (n=30)</text>
+<rect x="292" y="464" width="464" height="13" rx="4" fill="#23334c"/>
+<rect x="292" y="464" width="77.33333333333333" height="13" rx="4" fill="#62e5c9"/>
+<text x="885" y="477" text-anchor="end" fill="#62e5c9">1</text>
+<text x="30" y="511">수정 3회 · B (n=30)</text>
+<rect x="292" y="498" width="464" height="13" rx="4" fill="#23334c"/>
+<rect x="292" y="498" width="0.0" height="13" rx="4" fill="#ffbb75"/>
+<text x="885" y="511" text-anchor="end" fill="#ffbb75">0</text>
+</g></svg>

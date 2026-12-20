@@ -1,0 +1,5045 @@
+{
+  "id": "E07",
+  "difficulty": "easy",
+  "group": "challenge",
+  "D": {
+    "state": "SUCCESS",
+    "reason": "PASS",
+    "status": "PASS",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "overlap",
+        "overlapMs": 1,
+        "attacks": [
+          {
+            "type": "line",
+            "width": 140
+          },
+          {
+            "type": "donut",
+            "innerRadius": 90
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": []
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "FAIL",
+      "elapsedMs": 2386.23,
+      "tokens": {
+        "input_tokens": 1425,
+        "output_tokens": 131,
+        "total_tokens": 1556
+      },
+      "validationMs": 123.294,
+      "attempt": 0
+    },
+    "difficulty": "easy",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 10,
+          "x": 400,
+          "y": 130,
+          "length": 400,
+          "width": 140,
+          "direction": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 999,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 10,
+          "x": 400,
+          "y": 130,
+          "radius": 150,
+          "innerRadius": 90
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 1900,
+          "damage": 10,
+          "x": 400,
+          "y": 130,
+          "length": 400,
+          "width": 140,
+          "direction": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 999,
+          "warningMs": 1000,
+          "durationMs": 1900,
+          "damage": 10,
+          "x": 400,
+          "y": 130,
+          "radius": 150,
+          "innerRadius": 90
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 1,
+    "llmCalls": 2,
+    "elapsedMs": 8640.96,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "length": 400,
+              "width": 140,
+              "direction": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 999,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "innerRadius": 90
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "easy",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 1999,
+                "endMs": 4000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 20
+              }
+            ],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "DURATION",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 1000,
+              "message": "공격 지속 시간 초과",
+              "suggestion": "2000ms 이하로 줄이세요.",
+              "field": "durationMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DURATION",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 1999,
+              "message": "공격 지속 시간 초과",
+              "suggestion": "2000ms 이하로 줄이세요.",
+              "field": "durationMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.18246869409660108
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.22540250447227192
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.3220035778175313
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.3774597495527728
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.4400715563506261
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.5098389982110912
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.5867620751341681
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.6663685152057245
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.6386404293381037
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.6851520572450805
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.759391771019678
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.7871198568872988
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8148479427549195
+            },
+            {
+              "timeMs": 4510,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8389982110912343
+            },
+            {
+              "timeMs": 4620,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4730,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4840,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4950,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4999,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8524150268336315
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 418.0000000000007,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 220,
+              "x": 436.00000000000136,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 330,
+              "x": 454.00000000000205,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 440,
+              "x": 472.00000000000273,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 550,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 660,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 472.00000000000273,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4290,
+              "x": 454.00000000000205,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4400,
+              "x": 436.00000000000136,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4510,
+              "x": 418.0000000000007,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4620,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4730,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4840,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4950,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4999,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 123.294
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2260.61,
+        "tokens": {
+          "input_tokens": 1425,
+          "output_tokens": 131,
+          "total_tokens": 1556
+        },
+        "validationMs": 123.294,
+        "cumulativeMs": 2386.23,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL",
+        "search": {
+          "state": "NO_FEASIBLE_CANDIDATE",
+          "tested": 21,
+          "passed": 0,
+          "timeLimited": true,
+          "elapsedMs": 3000.66,
+          "best": [
+            {
+              "pattern": {
+                "version": 1,
+                "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+                "attacks": [
+                  {
+                    "type": "line",
+                    "startMs": 0,
+                    "warningMs": 1000,
+                    "durationMs": 2000,
+                    "damage": 10,
+                    "x": 400,
+                    "y": 130,
+                    "length": 400,
+                    "width": 140,
+                    "direction": 90
+                  },
+                  {
+                    "type": "donut",
+                    "startMs": 999,
+                    "warningMs": 1000,
+                    "durationMs": 3000,
+                    "damage": 10,
+                    "x": 400,
+                    "y": 130,
+                    "radius": 150,
+                    "innerRadius": 90
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 1,
+                  "field": "durationMs",
+                  "before": 3000,
+                  "after": 2000
+                }
+              ],
+              "cost": 0.333333,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [
+                "DURATION"
+              ],
+              "last": {
+                "timeMs": 4999,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.8524150268336315
+              }
+            },
+            {
+              "pattern": {
+                "version": 1,
+                "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+                "attacks": [
+                  {
+                    "type": "line",
+                    "startMs": 0,
+                    "warningMs": 1000,
+                    "durationMs": 3000,
+                    "damage": 10,
+                    "x": 400,
+                    "y": 130,
+                    "length": 400,
+                    "width": 140,
+                    "direction": 90
+                  },
+                  {
+                    "type": "donut",
+                    "startMs": 999,
+                    "warningMs": 1000,
+                    "durationMs": 2000,
+                    "damage": 10,
+                    "x": 400,
+                    "y": 130,
+                    "radius": 150,
+                    "innerRadius": 90
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 2,
+                  "field": "durationMs",
+                  "before": 3000,
+                  "after": 2000
+                }
+              ],
+              "cost": 0.333333,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [
+                "DURATION"
+              ],
+              "last": {
+                "timeMs": 4000,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.7316636851520573
+              }
+            },
+            {
+              "pattern": {
+                "version": 1,
+                "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+                "attacks": [
+                  {
+                    "type": "line",
+                    "startMs": 0,
+                    "warningMs": 1000,
+                    "durationMs": 1500,
+                    "damage": 10,
+                    "x": 400,
+                    "y": 130,
+                    "length": 400,
+                    "width": 140,
+                    "direction": 90
+                  },
+                  {
+                    "type": "donut",
+                    "startMs": 999,
+                    "warningMs": 1000,
+                    "durationMs": 3000,
+                    "damage": 10,
+                    "x": 400,
+                    "y": 130,
+                    "radius": 150,
+                    "innerRadius": 90
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 1,
+                  "field": "durationMs",
+                  "before": 3000,
+                  "after": 1500
+                }
+              ],
+              "cost": 0.5,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [
+                "DURATION"
+              ],
+              "last": {
+                "timeMs": 4999,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.8524150268336315
+              }
+            }
+          ]
+        },
+        "cumulativeMsWithSearch": 5391.05
+      },
+      {
+        "attempt": 1,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "length": 400,
+              "width": 140,
+              "direction": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 999,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "innerRadius": 90
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 1900,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "length": 400,
+              "width": 140,
+              "direction": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 999,
+              "warningMs": 1000,
+              "durationMs": 1900,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "innerRadius": 90
+            }
+          ]
+        },
+        "validation": {
+          "status": "PASS",
+          "difficulty": "easy",
+          "static": {
+            "status": "PASS",
+            "overlaps": [
+              {
+                "startMs": 1999,
+                "endMs": 2900,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 20
+              }
+            ],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [],
+          "issues": [],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.18246869409660108
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.22540250447227192
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.3220035778175313
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.3774597495527728
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.4400715563506261
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.5098389982110912
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.5867620751341681
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.6663685152057245
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.6386404293381037
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.6851520572450805
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.759391771019678
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.7871198568872988
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8148479427549195
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8389982110912343
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 3899,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8524150268336315
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 418.0000000000007,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 220,
+              "x": 436.00000000000136,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 330,
+              "x": 454.00000000000205,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 440,
+              "x": 472.00000000000273,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 550,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 660,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 472.00000000000273,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 3190,
+              "x": 454.00000000000205,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 3300,
+              "x": 436.00000000000136,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 3410,
+              "x": 418.0000000000007,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 3520,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 3630,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3899,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 109.13
+        },
+        "changes": [
+          {
+            "attackId": 1,
+            "field": "durationMs",
+            "before": 3000,
+            "after": 1900
+          },
+          {
+            "attackId": 2,
+            "field": "durationMs",
+            "before": 3000,
+            "after": 1900
+          }
+        ],
+        "explanation": "두 공격의 지속 시간을 1900ms로 줄여서 최대 지속 시간 제한(2000ms)을 준수하고, 두 공격의 피해 시간구간이 1ms 이상 겹치도록 조정했습니다.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "donut": 1
+            },
+            "damage": 20,
+            "durationMs": 4999
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "donut": 1
+            },
+            "damage": 20,
+            "durationMs": 3899
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": -1100,
+            "types": {
+              "donut": 0,
+              "line": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 3133.59,
+        "tokens": {
+          "input_tokens": 4641,
+          "output_tokens": 184,
+          "total_tokens": 4825
+        },
+        "validationMs": 109.13,
+        "cumulativeMs": 8636.07,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "PASS"
+      }
+    ]
+  },
+  "A": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "length": 400,
+              "width": 140,
+              "direction": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 999,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "innerRadius": 90
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "easy",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 1999,
+                "endMs": 4000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 20
+              }
+            ],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "DURATION",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 1000,
+              "message": "공격 지속 시간 초과",
+              "suggestion": "2000ms 이하로 줄이세요.",
+              "field": "durationMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DURATION",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 1999,
+              "message": "공격 지속 시간 초과",
+              "suggestion": "2000ms 이하로 줄이세요.",
+              "field": "durationMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.18246869409660108
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.22540250447227192
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.3220035778175313
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.3774597495527728
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.4400715563506261
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.5098389982110912
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.5867620751341681
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.6663685152057245
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.6386404293381037
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.6851520572450805
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.759391771019678
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.7871198568872988
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8148479427549195
+            },
+            {
+              "timeMs": 4510,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8389982110912343
+            },
+            {
+              "timeMs": 4620,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4730,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4840,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4950,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4999,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8524150268336315
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 418.0000000000007,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 220,
+              "x": 436.00000000000136,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 330,
+              "x": 454.00000000000205,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 440,
+              "x": 472.00000000000273,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 550,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 660,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 472.00000000000273,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4290,
+              "x": 454.00000000000205,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4400,
+              "x": 436.00000000000136,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4510,
+              "x": 418.0000000000007,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4620,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4730,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4840,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4950,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4999,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 123.294
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2260.61,
+        "tokens": {
+          "input_tokens": 1425,
+          "output_tokens": 131,
+          "total_tokens": 1556
+        },
+        "validationMs": 123.294,
+        "cumulativeMs": 2386.23,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL"
+      }
+    ],
+    "initial": {
+      "version": 1,
+      "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 10,
+          "x": 400,
+          "y": 130,
+          "length": 400,
+          "width": 140,
+          "direction": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 999,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 10,
+          "x": 400,
+          "y": 130,
+          "radius": 150,
+          "innerRadius": 90
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 10,
+          "x": 400,
+          "y": 130,
+          "length": 400,
+          "width": 140,
+          "direction": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 999,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 10,
+          "x": 400,
+          "y": 130,
+          "radius": 150,
+          "innerRadius": 90
+        }
+      ]
+    },
+    "status": "FAIL",
+    "reason": "FAIL",
+    "elapsedMs": 2386.23,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "source": "openai"
+  },
+  "updated": "2026-12-19T17:03:18.654212+00:00",
+  "B": {
+    "state": "FAILED",
+    "reason": "REPAIR_LIMIT",
+    "status": "FAIL",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "overlap",
+        "overlapMs": 1,
+        "attacks": [
+          {
+            "type": "line",
+            "width": 140
+          },
+          {
+            "type": "donut",
+            "innerRadius": 90
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": []
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "FAIL",
+      "elapsedMs": 2386.23,
+      "tokens": {
+        "input_tokens": 1425,
+        "output_tokens": 131,
+        "total_tokens": 1556
+      },
+      "validationMs": 123.294,
+      "attempt": 0
+    },
+    "difficulty": "easy",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 10,
+          "x": 400,
+          "y": 130,
+          "length": 400,
+          "width": 140,
+          "direction": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 999,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 10,
+          "x": 400,
+          "y": 130,
+          "radius": 150,
+          "innerRadius": 90
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 1050,
+          "durationMs": 2950,
+          "damage": 10,
+          "x": 400,
+          "y": 130,
+          "length": 400,
+          "width": 140,
+          "direction": 90
+        },
+        {
+          "type": "donut",
+          "startMs": 1039,
+          "warningMs": 1000,
+          "durationMs": 2961,
+          "damage": 10,
+          "x": 400,
+          "y": 130,
+          "radius": 150,
+          "innerRadius": 90
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 3,
+    "llmCalls": 4,
+    "elapsedMs": 15778.73,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "length": 400,
+              "width": 140,
+              "direction": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 999,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "innerRadius": 90
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "easy",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 1999,
+                "endMs": 4000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 20
+              }
+            ],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "DURATION",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 1000,
+              "message": "공격 지속 시간 초과",
+              "suggestion": "2000ms 이하로 줄이세요.",
+              "field": "durationMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DURATION",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 1999,
+              "message": "공격 지속 시간 초과",
+              "suggestion": "2000ms 이하로 줄이세요.",
+              "field": "durationMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.18246869409660108
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.22540250447227192
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.3220035778175313
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.3774597495527728
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.4400715563506261
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.5098389982110912
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.5867620751341681
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.6663685152057245
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.6386404293381037
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.6851520572450805
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.759391771019678
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.7871198568872988
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8148479427549195
+            },
+            {
+              "timeMs": 4510,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8389982110912343
+            },
+            {
+              "timeMs": 4620,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4730,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4840,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4950,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4999,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8524150268336315
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 418.0000000000007,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 220,
+              "x": 436.00000000000136,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 330,
+              "x": 454.00000000000205,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 440,
+              "x": 472.00000000000273,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 550,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 660,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 472.00000000000273,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4290,
+              "x": 454.00000000000205,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4400,
+              "x": 436.00000000000136,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4510,
+              "x": 418.0000000000007,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4620,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4730,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4840,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4950,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4999,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 123.294
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2260.61,
+        "tokens": {
+          "input_tokens": 1425,
+          "output_tokens": 131,
+          "total_tokens": 1556
+        },
+        "validationMs": 123.294,
+        "cumulativeMs": 2386.23,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL"
+      },
+      {
+        "attempt": 1,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "length": 400,
+              "width": 140,
+              "direction": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 999,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "innerRadius": 90
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1200,
+              "durationMs": 2800,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "length": 400,
+              "width": 140,
+              "direction": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 1198,
+              "warningMs": 1000,
+              "durationMs": 2802,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "innerRadius": 90
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "easy",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 2198,
+                "endMs": 4000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 20
+              }
+            ],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "DURATION",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 1200,
+              "message": "공격 지속 시간 초과",
+              "suggestion": "2000ms 이하로 줄이세요.",
+              "field": "durationMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DURATION",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 2198,
+              "message": "공격 지속 시간 초과",
+              "suggestion": "2000ms 이하로 줄이세요.",
+              "field": "durationMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.31932021466905186
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.22540250447227192
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.3220035778175313
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.3774597495527728
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.4400715563506261
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.5098389982110912
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.5867620751341681
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.6663685152057245
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.7459749552772809
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.6851520572450805
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.759391771019678
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.7871198568872988
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8148479427549195
+            },
+            {
+              "timeMs": 4510,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8389982110912343
+            },
+            {
+              "timeMs": 4620,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4730,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4840,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4950,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 5000,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8524150268336315
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 418.0000000000007,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 220,
+              "x": 436.00000000000136,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 330,
+              "x": 454.00000000000205,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 440,
+              "x": 472.00000000000273,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 550,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 660,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 472.00000000000273,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4290,
+              "x": 454.00000000000205,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4400,
+              "x": 436.00000000000136,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4510,
+              "x": 418.0000000000007,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4620,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4730,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4840,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4950,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5000,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 116.187
+        },
+        "changes": [
+          {
+            "attackId": 1,
+            "field": "durationMs",
+            "before": 3000,
+            "after": 2800
+          },
+          {
+            "attackId": 1,
+            "field": "warningMs",
+            "before": 1000,
+            "after": 1200
+          },
+          {
+            "attackId": 2,
+            "field": "durationMs",
+            "before": 3000,
+            "after": 2802
+          },
+          {
+            "attackId": 2,
+            "field": "startMs",
+            "before": 999,
+            "after": 1198
+          }
+        ],
+        "explanation": "예고 시간을 약간 늘려 선과 도넛 공격의 피해 지속 시간이 1ms 이상 겹치도록 조정했고, 지속 시간과 시작 시간을 소폭 조정하여 좁은 틈 조건을 유지하며 동시에 피해가 적용되도록 변경함.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "donut": 1
+            },
+            "damage": 20,
+            "durationMs": 4999
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "donut": 1
+            },
+            "damage": 20,
+            "durationMs": 5000
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 1,
+            "types": {
+              "donut": 0,
+              "line": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 4199.25,
+        "tokens": {
+          "input_tokens": 1874,
+          "output_tokens": 196,
+          "total_tokens": 2070
+        },
+        "validationMs": 116.187,
+        "cumulativeMs": 6704.22,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "FAIL"
+      },
+      {
+        "attempt": 2,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1200,
+              "durationMs": 2800,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "length": 400,
+              "width": 140,
+              "direction": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 1198,
+              "warningMs": 1000,
+              "durationMs": 2802,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "innerRadius": 90
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1100,
+              "durationMs": 2800,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "length": 400,
+              "width": 140,
+              "direction": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 1098,
+              "warningMs": 1000,
+              "durationMs": 2802,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "innerRadius": 90
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "easy",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 2098,
+                "endMs": 3900,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 20
+              }
+            ],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "DURATION",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 1100,
+              "message": "공격 지속 시간 초과",
+              "suggestion": "2000ms 이하로 줄이세요.",
+              "field": "durationMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DURATION",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 2098,
+              "message": "공격 지속 시간 초과",
+              "suggestion": "2000ms 이하로 줄이세요.",
+              "field": "durationMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.18246869409660108
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.22540250447227192
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.3220035778175313
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.3774597495527728
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.4400715563506261
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.5098389982110912
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.5867620751341681
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.6663685152057245
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.7459749552772809
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.6851520572450805
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.759391771019678
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.7871198568872988
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8148479427549195
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8389982110912343
+            },
+            {
+              "timeMs": 4510,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4620,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4730,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4840,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4900,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8524150268336315
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 418.0000000000007,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 220,
+              "x": 436.00000000000136,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 330,
+              "x": 454.00000000000205,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 440,
+              "x": 472.00000000000273,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 550,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 660,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 472.00000000000273,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4180,
+              "x": 454.00000000000205,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4290,
+              "x": 436.00000000000136,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4400,
+              "x": 418.0000000000007,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4510,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4620,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4730,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4840,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4900,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 86.461
+        },
+        "changes": [
+          {
+            "attackId": 1,
+            "field": "warningMs",
+            "before": 1200,
+            "after": 1100
+          },
+          {
+            "attackId": 2,
+            "field": "startMs",
+            "before": 1198,
+            "after": 1098
+          }
+        ],
+        "explanation": "두 공격 모두 발동 시작 시간이 2ms 차이로 조정되어 피해 구간이 2800ms 이상 겹치도록 수정하였습니다. 예고 시간과 지속 시간을 약간 줄여 전체 길이를 3900ms 내외로 유지하였습니다.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "donut": 1
+            },
+            "damage": 20,
+            "durationMs": 4999
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "donut": 1
+            },
+            "damage": 20,
+            "durationMs": 4900
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": -99,
+            "types": {
+              "donut": 0,
+              "line": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 4038.23,
+        "tokens": {
+          "input_tokens": 2047,
+          "output_tokens": 196,
+          "total_tokens": 2243
+        },
+        "validationMs": 86.461,
+        "cumulativeMs": 10837.93,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "FAIL"
+      },
+      {
+        "attempt": 3,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1100,
+              "durationMs": 2800,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "length": 400,
+              "width": 140,
+              "direction": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 1098,
+              "warningMs": 1000,
+              "durationMs": 2802,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "innerRadius": 90
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "좁은 틈을 둔 폭 140px 선과 반경 90px 도넛 겹침 이지 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1050,
+              "durationMs": 2950,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "length": 400,
+              "width": 140,
+              "direction": 90
+            },
+            {
+              "type": "donut",
+              "startMs": 1039,
+              "warningMs": 1000,
+              "durationMs": 2961,
+              "damage": 10,
+              "x": 400,
+              "y": 130,
+              "radius": 150,
+              "innerRadius": 90
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "easy",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 2039,
+                "endMs": 4000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 20
+              }
+            ],
+            "rules": {
+              "min_warning": 900,
+              "max_damage": 20,
+              "max_active_ms": 2000,
+              "max_simultaneous": 2,
+              "max_burst": 35
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "DURATION",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 1050,
+              "message": "공격 지속 시간 초과",
+              "suggestion": "2000ms 이하로 줄이세요.",
+              "field": "durationMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DURATION",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 2039,
+              "message": "공격 지속 시간 초과",
+              "suggestion": "2000ms 이하로 줄이세요.",
+              "field": "durationMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.18246869409660108
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.22540250447227192
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.3220035778175313
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.3774597495527728
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.4400715563506261
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.5098389982110912
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.5867620751341681
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.8389982110912344,
+              "reachableRatio": 0.6663685152057245
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.6386404293381037
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.6851520572450805
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.7316636851520573,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.7316636851520573
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.759391771019678
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.7871198568872988
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8148479427549195
+            },
+            {
+              "timeMs": 4510,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8389982110912343
+            },
+            {
+              "timeMs": 4620,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4730,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4840,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 4950,
+              "safeRatio": 0.8524150268336315,
+              "reachableRatio": 0.8524150268336315
+            },
+            {
+              "timeMs": 5000,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8524150268336315
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 418.0000000000007,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 220,
+              "x": 436.00000000000136,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 330,
+              "x": 454.00000000000205,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 440,
+              "x": 472.00000000000273,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 550,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 660,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 490.0000000000034,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 472.00000000000273,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4290,
+              "x": 454.00000000000205,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4400,
+              "x": 436.00000000000136,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4510,
+              "x": 418.0000000000007,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4620,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 4730,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4840,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4950,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 5000,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 110.063
+        },
+        "changes": [
+          {
+            "attackId": 1,
+            "field": "durationMs",
+            "before": 2800,
+            "after": 2950
+          },
+          {
+            "attackId": 1,
+            "field": "warningMs",
+            "before": 1100,
+            "after": 1050
+          },
+          {
+            "attackId": 2,
+            "field": "durationMs",
+            "before": 2802,
+            "after": 2961
+          },
+          {
+            "attackId": 2,
+            "field": "startMs",
+            "before": 1098,
+            "after": 1039
+          }
+        ],
+        "explanation": "도넛 예고 시간을 1039ms로 조정해 직선 예고 종료와 겹치도록 하여 피해 구간이 최소 1ms 겹치게 함. 전체 길이도 비슷하게 맞춤.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "donut": 1
+            },
+            "damage": 20,
+            "durationMs": 4999
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "donut": 1
+            },
+            "damage": 20,
+            "durationMs": 5000
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 1,
+            "types": {
+              "donut": 0,
+              "line": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 4812.89,
+        "tokens": {
+          "input_tokens": 2219,
+          "output_tokens": 189,
+          "total_tokens": 2408
+        },
+        "validationMs": 110.063,
+        "cumulativeMs": 15770.46,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "FAIL"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1944 @@
+{
+  "id": "N04",
+  "difficulty": "normal",
+  "group": "general",
+  "D": {
+    "state": "SUCCESS",
+    "reason": "PASS",
+    "status": "PASS",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "overlap",
+        "overlapMs": 1,
+        "attacks": [
+          {
+            "type": "donut",
+            "x": 400,
+            "y": 240
+          },
+          {
+            "type": "line",
+            "width": 70
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": []
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "PASS",
+      "elapsedMs": 2636.3,
+      "tokens": {
+        "input_tokens": 1419,
+        "output_tokens": 115,
+        "total_tokens": 1534
+      },
+      "validationMs": 163.061,
+      "attempt": 0
+    },
+    "difficulty": "normal",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "중심 도넛과 직선 겹침 패턴",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "radius": 150,
+          "innerRadius": 90
+        },
+        {
+          "type": "line",
+          "startMs": 500,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "length": 300,
+          "width": 70,
+          "direction": 0
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "중심 도넛과 직선 겹침 패턴",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "radius": 150,
+          "innerRadius": 90
+        },
+        {
+          "type": "line",
+          "startMs": 500,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "length": 300,
+          "width": 70,
+          "direction": 0
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 2640.22,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "중심 도넛과 직선 겹침 패턴",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 150,
+              "innerRadius": 90
+            },
+            {
+              "type": "line",
+              "startMs": 500,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "length": 300,
+              "width": 70,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "PASS",
+          "difficulty": "normal",
+          "static": {
+            "status": "PASS",
+            "overlaps": [
+              {
+                "startMs": 1500,
+                "endMs": 4000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 40
+              }
+            ],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [],
+          "issues": [],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.832737030411449,
+              "reachableRatio": 0.20572450805008943
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.832737030411449,
+              "reachableRatio": 0.2441860465116279
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.832737030411449,
+              "reachableRatio": 0.2853309481216458
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.832737030411449,
+              "reachableRatio": 0.33184257602862255
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.3354203935599284
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.3881932021466905
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.4481216457960644
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.5134168157423972
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.5876565295169947
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.6726296958855098
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7245080500894454
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.9194991055456172,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.9194991055456172,
+              "reachableRatio": 0.8542039355992844
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.9194991055456172,
+              "reachableRatio": 0.9186046511627907
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.9194991055456172,
+              "reachableRatio": 0.9194991055456172
+            },
+            {
+              "timeMs": 4500,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9194991055456172
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 417.988796513383,
+              "y": 377.988796513383,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 220,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 330,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 417.988796513383,
+              "y": 377.988796513383,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 4290,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 4400,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4500,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 163.061
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2470.41,
+        "tokens": {
+          "input_tokens": 1419,
+          "output_tokens": 115,
+          "total_tokens": 1534
+        },
+        "validationMs": 163.061,
+        "cumulativeMs": 2636.3,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "PASS"
+      }
+    ]
+  },
+  "A": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "중심 도넛과 직선 겹침 패턴",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 150,
+              "innerRadius": 90
+            },
+            {
+              "type": "line",
+              "startMs": 500,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "length": 300,
+              "width": 70,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "PASS",
+          "difficulty": "normal",
+          "static": {
+            "status": "PASS",
+            "overlaps": [
+              {
+                "startMs": 1500,
+                "endMs": 4000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 40
+              }
+            ],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [],
+          "issues": [],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.832737030411449,
+              "reachableRatio": 0.20572450805008943
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.832737030411449,
+              "reachableRatio": 0.2441860465116279
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.832737030411449,
+              "reachableRatio": 0.2853309481216458
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.832737030411449,
+              "reachableRatio": 0.33184257602862255
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.3354203935599284
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.3881932021466905
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.4481216457960644
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.5134168157423972
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.5876565295169947
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.6726296958855098
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7245080500894454
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.9194991055456172,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.9194991055456172,
+              "reachableRatio": 0.8542039355992844
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.9194991055456172,
+              "reachableRatio": 0.9186046511627907
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.9194991055456172,
+              "reachableRatio": 0.9194991055456172
+            },
+            {
+              "timeMs": 4500,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9194991055456172
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 417.988796513383,
+              "y": 377.988796513383,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 220,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 330,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 417.988796513383,
+              "y": 377.988796513383,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 4290,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 4400,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4500,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 163.061
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2470.41,
+        "tokens": {
+          "input_tokens": 1419,
+          "output_tokens": 115,
+          "total_tokens": 1534
+        },
+        "validationMs": 163.061,
+        "cumulativeMs": 2636.3,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "PASS"
+      }
+    ],
+    "initial": {
+      "version": 1,
+      "name": "중심 도넛과 직선 겹침 패턴",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "radius": 150,
+          "innerRadius": 90
+        },
+        {
+          "type": "line",
+          "startMs": 500,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "length": 300,
+          "width": 70,
+          "direction": 0
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "중심 도넛과 직선 겹침 패턴",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "radius": 150,
+          "innerRadius": 90
+        },
+        {
+          "type": "line",
+          "startMs": 500,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "length": 300,
+          "width": 70,
+          "direction": 0
+        }
+      ]
+    },
+    "status": "PASS",
+    "reason": "PASS",
+    "elapsedMs": 2636.3,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "source": "openai"
+  },
+  "updated": "2026-12-19T17:03:35.670504+00:00",
+  "B": {
+    "state": "SUCCESS",
+    "reason": "PASS",
+    "status": "PASS",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "overlap",
+        "overlapMs": 1,
+        "attacks": [
+          {
+            "type": "donut",
+            "x": 400,
+            "y": 240
+          },
+          {
+            "type": "line",
+            "width": 70
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": []
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "PASS",
+      "elapsedMs": 2636.3,
+      "tokens": {
+        "input_tokens": 1419,
+        "output_tokens": 115,
+        "total_tokens": 1534
+      },
+      "validationMs": 163.061,
+      "attempt": 0
+    },
+    "difficulty": "normal",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "중심 도넛과 직선 겹침 패턴",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "radius": 150,
+          "innerRadius": 90
+        },
+        {
+          "type": "line",
+          "startMs": 500,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "length": 300,
+          "width": 70,
+          "direction": 0
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "중심 도넛과 직선 겹침 패턴",
+      "attacks": [
+        {
+          "type": "donut",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "radius": 150,
+          "innerRadius": 90
+        },
+        {
+          "type": "line",
+          "startMs": 500,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 20,
+          "x": 400,
+          "y": 240,
+          "length": 300,
+          "width": 70,
+          "direction": 0
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 2636.89,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "중심 도넛과 직선 겹침 패턴",
+          "attacks": [
+            {
+              "type": "donut",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "radius": 150,
+              "innerRadius": 90
+            },
+            {
+              "type": "line",
+              "startMs": 500,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 20,
+              "x": 400,
+              "y": 240,
+              "length": 300,
+              "width": 70,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "PASS",
+          "difficulty": "normal",
+          "static": {
+            "status": "PASS",
+            "overlaps": [
+              {
+                "startMs": 1500,
+                "endMs": 4000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 40
+              }
+            ],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [],
+          "issues": [],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.832737030411449,
+              "reachableRatio": 0.20572450805008943
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.832737030411449,
+              "reachableRatio": 0.2441860465116279
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.832737030411449,
+              "reachableRatio": 0.2853309481216458
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.832737030411449,
+              "reachableRatio": 0.33184257602862255
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.3354203935599284
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.3881932021466905
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.4481216457960644
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.5134168157423972
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.5876565295169947
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.6726296958855098
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7245080500894454
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.7710196779964222,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.9194991055456172,
+              "reachableRatio": 0.7710196779964222
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.9194991055456172,
+              "reachableRatio": 0.8542039355992844
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.9194991055456172,
+              "reachableRatio": 0.9186046511627907
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.9194991055456172,
+              "reachableRatio": 0.9194991055456172
+            },
+            {
+              "timeMs": 4500,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9194991055456172
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 417.988796513383,
+              "y": 377.988796513383,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 220,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 330,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 435.97759302676604,
+              "y": 395.97759302676604,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 417.988796513383,
+              "y": 377.988796513383,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 4290,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 4400,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4500,
+              "x": 400.0,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 163.061
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2470.41,
+        "tokens": {
+          "input_tokens": 1419,
+          "output_tokens": 115,
+          "total_tokens": 1534
+        },
+        "validationMs": 163.061,
+        "cumulativeMs": 2636.3,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "PASS"
+      }
+    ]
+  }
+}

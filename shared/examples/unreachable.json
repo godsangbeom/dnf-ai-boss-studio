@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "탈출 시간 부족",
+  "attacks": [
+    {"type":"circle","x":400,"y":360,"radius":180,"startMs":0,"warningMs":600,"durationMs":500,"damage":20}
+  ]
+}

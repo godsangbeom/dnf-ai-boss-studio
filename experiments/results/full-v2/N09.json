@@ -1,0 +1,767 @@
+{
+  "id": "N09",
+  "difficulty": "normal",
+  "group": "challenge",
+  "D": {
+    "state": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "status": "UNKNOWN",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "overlap",
+        "overlapMs": 1,
+        "attacks": [
+          {
+            "type": "line",
+            "x": 0,
+            "y": 120,
+            "width": 240,
+            "length": 800
+          },
+          {
+            "type": "line",
+            "x": 0,
+            "y": 360
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": [
+        "length 적용 대상 불명확",
+        "width 적용 대상 불명확"
+      ]
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "UNKNOWN",
+      "elapsedMs": 2707.48,
+      "tokens": {
+        "input_tokens": 1471,
+        "output_tokens": 115,
+        "total_tokens": 1586
+      },
+      "validationMs": 35.318,
+      "attempt": 0
+    },
+    "difficulty": "normal",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "가로 직선 두 개 겹치는 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 15,
+          "x": 0,
+          "y": 120,
+          "length": 800,
+          "width": 240,
+          "direction": 0
+        },
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 15,
+          "x": 0,
+          "y": 360,
+          "length": 800,
+          "width": 240,
+          "direction": 0
+        }
+      ]
+    },
+    "final": null,
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 2711.19,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "가로 직선 두 개 겹치는 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 15,
+              "x": 0,
+              "y": 120,
+              "length": 800,
+              "width": 240,
+              "direction": 0
+            },
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 15,
+              "x": 0,
+              "y": 360,
+              "length": 800,
+              "width": 240,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "normal",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 1000,
+                "endMs": 4000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 30
+              }
+            ],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 1000,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "FULL_GRID",
+              "attackIds": [
+                1,
+                2
+              ],
+              "timeMs": 1000,
+              "message": "모든 격자점이 동시에 피격됨",
+              "suggestion": "공격 반경을 줄이거나 발동 시각을 분산하세요.",
+              "field": null,
+              "severity": "FAIL"
+            },
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1,
+                2
+              ],
+              "timeMs": 1000,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1000,
+              "safeRatio": 0.0,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 35.318
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 2669.8,
+        "tokens": {
+          "input_tokens": 1471,
+          "output_tokens": 115,
+          "total_tokens": 1586
+        },
+        "validationMs": 35.318,
+        "cumulativeMs": 2707.48,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": []
+        },
+        "status": "UNKNOWN"
+      }
+    ]
+  },
+  "A": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "가로 직선 두 개 겹치는 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 15,
+              "x": 0,
+              "y": 120,
+              "length": 800,
+              "width": 240,
+              "direction": 0
+            },
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 15,
+              "x": 0,
+              "y": 360,
+              "length": 800,
+              "width": 240,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "normal",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 1000,
+                "endMs": 4000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 30
+              }
+            ],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 1000,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "FULL_GRID",
+              "attackIds": [
+                1,
+                2
+              ],
+              "timeMs": 1000,
+              "message": "모든 격자점이 동시에 피격됨",
+              "suggestion": "공격 반경을 줄이거나 발동 시각을 분산하세요.",
+              "field": null,
+              "severity": "FAIL"
+            },
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1,
+                2
+              ],
+              "timeMs": 1000,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1000,
+              "safeRatio": 0.0,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 35.318
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 2669.8,
+        "tokens": {
+          "input_tokens": 1471,
+          "output_tokens": 115,
+          "total_tokens": 1586
+        },
+        "validationMs": 35.318,
+        "cumulativeMs": 2707.48,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": []
+        },
+        "status": "UNKNOWN"
+      }
+    ],
+    "initial": {
+      "version": 1,
+      "name": "가로 직선 두 개 겹치는 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 15,
+          "x": 0,
+          "y": 120,
+          "length": 800,
+          "width": 240,
+          "direction": 0
+        },
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 15,
+          "x": 0,
+          "y": 360,
+          "length": 800,
+          "width": 240,
+          "direction": 0
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "가로 직선 두 개 겹치는 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 15,
+          "x": 0,
+          "y": 120,
+          "length": 800,
+          "width": 240,
+          "direction": 0
+        },
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 15,
+          "x": 0,
+          "y": 360,
+          "length": 800,
+          "width": 240,
+          "direction": 0
+        }
+      ]
+    },
+    "status": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "elapsedMs": 2707.48,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "source": "openai"
+  },
+  "updated": "2026-12-19T17:03:35.694916+00:00",
+  "B": {
+    "state": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "status": "UNKNOWN",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "overlap",
+        "overlapMs": 1,
+        "attacks": [
+          {
+            "type": "line",
+            "x": 0,
+            "y": 120,
+            "width": 240,
+            "length": 800
+          },
+          {
+            "type": "line",
+            "x": 0,
+            "y": 360
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": [
+        "length 적용 대상 불명확",
+        "width 적용 대상 불명확"
+      ]
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "UNKNOWN",
+      "elapsedMs": 2707.48,
+      "tokens": {
+        "input_tokens": 1471,
+        "output_tokens": 115,
+        "total_tokens": 1586
+      },
+      "validationMs": 35.318,
+      "attempt": 0
+    },
+    "difficulty": "normal",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "가로 직선 두 개 겹치는 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 15,
+          "x": 0,
+          "y": 120,
+          "length": 800,
+          "width": 240,
+          "direction": 0
+        },
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 1000,
+          "durationMs": 3000,
+          "damage": 15,
+          "x": 0,
+          "y": 360,
+          "length": 800,
+          "width": 240,
+          "direction": 0
+        }
+      ]
+    },
+    "final": null,
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 2707.73,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "가로 직선 두 개 겹치는 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 15,
+              "x": 0,
+              "y": 120,
+              "length": 800,
+              "width": 240,
+              "direction": 0
+            },
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 1000,
+              "durationMs": 3000,
+              "damage": 15,
+              "x": 0,
+              "y": 360,
+              "length": 800,
+              "width": 240,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "normal",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 1000,
+                "endMs": 4000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 30
+              }
+            ],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": false,
+          "failureTimeMs": 1000,
+          "attackIds": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "FULL_GRID",
+              "attackIds": [
+                1,
+                2
+              ],
+              "timeMs": 1000,
+              "message": "모든 격자점이 동시에 피격됨",
+              "suggestion": "공격 반경을 줄이거나 발동 시각을 분산하세요.",
+              "field": null,
+              "severity": "FAIL"
+            },
+            {
+              "code": "NO_PATH",
+              "attackIds": [
+                1,
+                2
+              ],
+              "timeMs": 1000,
+              "message": "도달 가능한 무피격 경로 소진",
+              "suggestion": "발동을 늦추거나 인접한 안전 지대를 넓히세요.",
+              "field": null,
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1000,
+              "safeRatio": 0.0,
+              "reachableRatio": 0
+            }
+          ],
+          "path": [],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 35.318
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 2669.8,
+        "tokens": {
+          "input_tokens": 1471,
+          "output_tokens": 115,
+          "total_tokens": 1586
+        },
+        "validationMs": 35.318,
+        "cumulativeMs": 2707.48,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": []
+        },
+        "status": "UNKNOWN"
+      }
+    ]
+  }
+}

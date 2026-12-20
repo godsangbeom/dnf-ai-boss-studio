@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" width="920" height="240">
+<rect width="100%" height="100%" fill="#101927"/>
+<g fill="#eaf3ff" font-family="Malgun Gothic, sans-serif" font-size="16">
+<text x="30" y="34" fill="#62e5c9">OPENAI · gpt-4.1-mini   /   full-v2</text>
+<text x="30" y="72" font-size="25" font-weight="bold">후보 통과율 및 통과 후보를 제시한 응답의 채택률</text>
+<text x="30" y="101" fill="#b3c4db">A 단순 생성     D 검증 피드백 + 후보 탐색     B 무피드백 재시도</text>
+<text x="30" y="137">후보 통과 · D (n=175)</text>
+<rect x="292" y="124" width="464" height="13" rx="4" fill="#23334c"/>
+<rect x="292" y="124" width="26.512960000000003" height="13" rx="4" fill="#62e5c9"/>
+<text x="885" y="137" text-anchor="end" fill="#62e5c9">5.71%</text>
+<text x="30" y="171">모델 채택 · D (n=3)</text>
+<rect x="292" y="158" width="464" height="13" rx="4" fill="#23334c"/>
+<rect x="292" y="158" width="464.0" height="13" rx="4" fill="#62e5c9"/>
+<text x="885" y="171" text-anchor="end" fill="#62e5c9">100%</text>
+</g></svg>

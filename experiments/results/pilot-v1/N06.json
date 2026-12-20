@@ -1,0 +1,942 @@
+{
+  "id": "N06",
+  "difficulty": "normal",
+  "group": "challenge",
+  "C": {
+    "state": "SUCCESS",
+    "reason": "PASS",
+    "status": "PASS",
+    "source": "openai",
+    "mode": "agent",
+    "baseline": {
+      "status": "PASS",
+      "elapsedMs": 2563.11,
+      "tokens": {
+        "input_tokens": 1130,
+        "output_tokens": 102,
+        "total_tokens": 1232
+      },
+      "validationMs": 44.319,
+      "attempt": 0
+    },
+    "difficulty": "normal",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "차례대로 터지는 원과 직선",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 600,
+          "warningMs": 600,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 180
+        },
+        {
+          "type": "line",
+          "startMs": 1800,
+          "warningMs": 600,
+          "durationMs": 600,
+          "damage": 15,
+          "x": 400,
+          "y": 360,
+          "length": 400,
+          "width": 90,
+          "direction": 0
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "차례대로 터지는 원과 직선",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 600,
+          "warningMs": 600,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 180
+        },
+        {
+          "type": "line",
+          "startMs": 1800,
+          "warningMs": 600,
+          "durationMs": 600,
+          "damage": 15,
+          "x": 400,
+          "y": 360,
+          "length": 400,
+          "width": 90,
+          "direction": 0
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 2567.06,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "차례대로 터지는 원과 직선",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 600,
+              "warningMs": 600,
+              "durationMs": 600,
+              "damage": 10,
+              "x": 400,
+              "y": 360,
+              "radius": 180
+            },
+            {
+              "type": "line",
+              "startMs": 1800,
+              "warningMs": 600,
+              "durationMs": 600,
+              "damage": 15,
+              "x": 400,
+              "y": 360,
+              "length": 400,
+              "width": 90,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "PASS",
+          "difficulty": "normal",
+          "static": {
+            "status": "PASS",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [],
+          "issues": [],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.31932021466905186
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.7289803220035778,
+              "reachableRatio": 0.09928443649373882
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.7289803220035778,
+              "reachableRatio": 0.15384615384615385
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.7289803220035778,
+              "reachableRatio": 0.21198568872987478
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.7289803220035778,
+              "reachableRatio": 0.2737030411449016
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.7289803220035778,
+              "reachableRatio": 0.33899821109123435
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.7289803220035778,
+              "reachableRatio": 0.407871198568873
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.4803220035778175
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.6073345259391771
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.7343470483005367
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8246869409660107
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9087656529516994
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.8622540250447227,
+              "reachableRatio": 0.8255813953488372
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.8622540250447227,
+              "reachableRatio": 0.8407871198568873
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.8622540250447227,
+              "reachableRatio": 0.851520572450805
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.8622540250447227,
+              "reachableRatio": 0.8595706618962433
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.8622540250447227,
+              "reachableRatio": 0.8622540250447227
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.8622540250447227,
+              "reachableRatio": 0.8622540250447227
+            },
+            {
+              "timeMs": 3000,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8622540250447227
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 381.9999999999993,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 220,
+              "x": 364.0112034866163,
+              "y": 342.011203486617,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 330,
+              "x": 346.0224069732333,
+              "y": 324.02240697323396,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 440,
+              "x": 328.03361045985025,
+              "y": 306.03361045985093,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 550,
+              "x": 310.04481394646723,
+              "y": 288.0448139464679,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 660,
+              "x": 292.0560174330842,
+              "y": 270.0560174330849,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 770,
+              "x": 274.0672209197012,
+              "y": 252.06722091970119,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 880,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 990,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 274.0672209197012,
+              "y": 252.06722091970119,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 2090,
+              "x": 292.0560174330842,
+              "y": 270.0560174330849,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 2200,
+              "x": 310.04481394646723,
+              "y": 288.0448139464679,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 2310,
+              "x": 328.03361045985025,
+              "y": 306.03361045985093,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 2420,
+              "x": 346.0224069732333,
+              "y": 324.02240697323396,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 2530,
+              "x": 364.0112034866163,
+              "y": 342.011203486617,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 2640,
+              "x": 381.9999999999993,
+              "y": 360.0,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 2750,
+              "x": 381.9999999999993,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 381.9999999999993,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 381.9999999999993,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3000,
+              "x": 381.9999999999993,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 44.319
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2516.58,
+        "tokens": {
+          "input_tokens": 1130,
+          "output_tokens": 102,
+          "total_tokens": 1232
+        },
+        "validationMs": 44.319,
+        "cumulativeMs": 2563.11,
+        "status": "PASS"
+      }
+    ]
+  },
+  "A": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "차례대로 터지는 원과 직선",
+          "attacks": [
+            {
+              "type": "circle",
+              "startMs": 600,
+              "warningMs": 600,
+              "durationMs": 600,
+              "damage": 10,
+              "x": 400,
+              "y": 360,
+              "radius": 180
+            },
+            {
+              "type": "line",
+              "startMs": 1800,
+              "warningMs": 600,
+              "durationMs": 600,
+              "damage": 15,
+              "x": 400,
+              "y": 360,
+              "length": 400,
+              "width": 90,
+              "direction": 0
+            }
+          ]
+        },
+        "validation": {
+          "status": "PASS",
+          "difficulty": "normal",
+          "static": {
+            "status": "PASS",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 600,
+              "max_damage": 35,
+              "max_active_ms": 3000,
+              "max_simultaneous": 3,
+              "max_burst": 60
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [],
+          "issues": [],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.22808586762075134
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.27191413237924866
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.31932021466905186
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.7289803220035778,
+              "reachableRatio": 0.09928443649373882
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.7289803220035778,
+              "reachableRatio": 0.15384615384615385
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.7289803220035778,
+              "reachableRatio": 0.21198568872987478
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 0.7289803220035778,
+              "reachableRatio": 0.2737030411449016
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 0.7289803220035778,
+              "reachableRatio": 0.33899821109123435
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 0.7289803220035778,
+              "reachableRatio": 0.407871198568873
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.4803220035778175
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.6073345259391771
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.7343470483005367
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8246869409660107
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9087656529516994
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.8622540250447227,
+              "reachableRatio": 0.8255813953488372
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.8622540250447227,
+              "reachableRatio": 0.8407871198568873
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.8622540250447227,
+              "reachableRatio": 0.851520572450805
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.8622540250447227,
+              "reachableRatio": 0.8595706618962433
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.8622540250447227,
+              "reachableRatio": 0.8622540250447227
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.8622540250447227,
+              "reachableRatio": 0.8622540250447227
+            },
+            {
+              "timeMs": 3000,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8622540250447227
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 381.9999999999993,
+              "y": 360.0,
+              "holdMs": 75
+            },
+            {
+              "timeMs": 220,
+              "x": 364.0112034866163,
+              "y": 342.011203486617,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 330,
+              "x": 346.0224069732333,
+              "y": 324.02240697323396,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 440,
+              "x": 328.03361045985025,
+              "y": 306.03361045985093,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 550,
+              "x": 310.04481394646723,
+              "y": 288.0448139464679,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 660,
+              "x": 292.0560174330842,
+              "y": 270.0560174330849,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 770,
+              "x": 274.0672209197012,
+              "y": 252.06722091970119,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 880,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 990,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 256.07842440631816,
+              "y": 234.07842440631515,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 274.0672209197012,
+              "y": 252.06722091970119,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 2090,
+              "x": 292.0560174330842,
+              "y": 270.0560174330849,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 2200,
+              "x": 310.04481394646723,
+              "y": 288.0448139464679,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 2310,
+              "x": 328.03361045985025,
+              "y": 306.03361045985093,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 2420,
+              "x": 346.0224069732333,
+              "y": 324.02240697323396,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 2530,
+              "x": 364.0112034866163,
+              "y": 342.011203486617,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 2640,
+              "x": 381.9999999999993,
+              "y": 360.0,
+              "holdMs": 106
+            },
+            {
+              "timeMs": 2750,
+              "x": 381.9999999999993,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 381.9999999999993,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 381.9999999999993,
+              "y": 360.0,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3000,
+              "x": 381.9999999999993,
+              "y": 360.0,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 44.319
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2516.58,
+        "tokens": {
+          "input_tokens": 1130,
+          "output_tokens": 102,
+          "total_tokens": 1232
+        },
+        "validationMs": 44.319,
+        "cumulativeMs": 2563.11,
+        "status": "PASS"
+      }
+    ],
+    "initial": {
+      "version": 1,
+      "name": "차례대로 터지는 원과 직선",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 600,
+          "warningMs": 600,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 180
+        },
+        {
+          "type": "line",
+          "startMs": 1800,
+          "warningMs": 600,
+          "durationMs": 600,
+          "damage": 15,
+          "x": 400,
+          "y": 360,
+          "length": 400,
+          "width": 90,
+          "direction": 0
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "차례대로 터지는 원과 직선",
+      "attacks": [
+        {
+          "type": "circle",
+          "startMs": 600,
+          "warningMs": 600,
+          "durationMs": 600,
+          "damage": 10,
+          "x": 400,
+          "y": 360,
+          "radius": 180
+        },
+        {
+          "type": "line",
+          "startMs": 1800,
+          "warningMs": 600,
+          "durationMs": 600,
+          "damage": 15,
+          "x": 400,
+          "y": 360,
+          "length": 400,
+          "width": 90,
+          "direction": 0
+        }
+      ]
+    },
+    "status": "PASS",
+    "reason": "PASS",
+    "elapsedMs": 2563.11,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "source": "openai"
+  },
+  "updated": "2026-12-19T12:15:41.493093+00:00"
+}

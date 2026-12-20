@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "name": "동시 전장 봉쇄",
+  "attacks": [
+    {"type":"line","x":0,"y":120,"width":240,"length":800,"direction":0,"startMs":0,"warningMs":900,"durationMs":500,"damage":20},
+    {"type":"line","x":0,"y":360,"width":240,"length":800,"direction":0,"startMs":0,"warningMs":900,"durationMs":500,"damage":20}
+  ]
+}

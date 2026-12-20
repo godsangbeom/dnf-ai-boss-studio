@@ -1,0 +1,84 @@
+{
+  "protocol": {
+    "ids": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "N01",
+      "N02",
+      "N03",
+      "N04",
+      "N05",
+      "N06",
+      "N07",
+      "N08",
+      "N09",
+      "N10",
+      "H01",
+      "H02",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
+      "H08",
+      "H09",
+      "H10"
+    ],
+    "source": "openai",
+    "model": "gpt-4.1-mini",
+    "edge": false,
+    "strategy": "v2",
+    "dataset": {
+      "prompts.json": "832bfca685af53e58688f2b7d1b86c656a400b988a6dff6e51015af4ab72513e",
+      "edge_cases.json": "14a60c015ddbfa7d2e9e656dd0a89b4e914789f028bf7b6ee11378b05d6e38bc"
+    },
+    "implementation": "92060b83fd3dd5a6a09a4c32aaaba0d15badcd4156df124c0bc2595ad8efeee8",
+    "rules": {
+      "easy": {
+        "min_warning": 900,
+        "max_damage": 20,
+        "max_active_ms": 2000,
+        "max_simultaneous": 2,
+        "max_burst": 35
+      },
+      "normal": {
+        "min_warning": 600,
+        "max_damage": 35,
+        "max_active_ms": 3000,
+        "max_simultaneous": 3,
+        "max_burst": 60
+      },
+      "hard": {
+        "min_warning": 350,
+        "max_damage": 50,
+        "max_active_ms": 5000,
+        "max_simultaneous": 5,
+        "max_burst": 85
+      }
+    },
+    "resolution": {
+      "grid_px": 18,
+      "step_ms": 110,
+      "max_states": 500000,
+      "max_seconds": 4.0
+    },
+    "maxRepairs": 3,
+    "timeoutSeconds": 120,
+    "structuredOutputs": true,
+    "primary": "D"
+  },
+  "started": "2026-12-19T13:31:01.577835+00:00",
+  "reserved": 61,
+  "pending": null,
+  "budget": 65,
+  "withB": true,
+  "updated": "2026-12-19T17:02:28.248970+00:00"
+}

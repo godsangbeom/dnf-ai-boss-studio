@@ -1,0 +1,2380 @@
+{
+  "id": "H03",
+  "difficulty": "hard",
+  "group": "general",
+  "D": {
+    "state": "SUCCESS",
+    "reason": "PASS",
+    "status": "PASS",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "overlap",
+        "overlapMs": 1,
+        "attacks": [
+          {
+            "type": "line",
+            "width": 100
+          },
+          {
+            "type": "sector",
+            "direction": 90
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": []
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "FAIL",
+      "elapsedMs": 2466.8,
+      "tokens": {
+        "input_tokens": 1411,
+        "output_tokens": 113,
+        "total_tokens": 1524
+      },
+      "validationMs": 15.605,
+      "attempt": 0
+    },
+    "difficulty": "hard",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "직선과 부채꼴 겹침 공격 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 200,
+          "durationMs": 800,
+          "damage": 15,
+          "x": 400,
+          "y": 130,
+          "length": 300,
+          "width": 100,
+          "direction": 0
+        },
+        {
+          "type": "sector",
+          "startMs": 0,
+          "warningMs": 500,
+          "durationMs": 500,
+          "damage": 20,
+          "x": 400,
+          "y": 130,
+          "radius": 200,
+          "direction": 90,
+          "angle": 90
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "직선과 부채꼴 겹침 공격 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 350,
+          "durationMs": 800,
+          "damage": 15,
+          "x": 400,
+          "y": 130,
+          "length": 300,
+          "width": 100,
+          "direction": 0
+        },
+        {
+          "type": "sector",
+          "startMs": 0,
+          "warningMs": 500,
+          "durationMs": 500,
+          "damage": 20,
+          "x": 400,
+          "y": 130,
+          "radius": 200,
+          "direction": 90,
+          "angle": 90
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 1,
+    "llmCalls": 2,
+    "elapsedMs": 5388.72,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "직선과 부채꼴 겹침 공격 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 800,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "length": 300,
+              "width": 100,
+              "direction": 0
+            },
+            {
+              "type": "sector",
+              "startMs": 0,
+              "warningMs": 500,
+              "durationMs": 500,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "radius": 200,
+              "direction": 90,
+              "angle": 90
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 500,
+                "endMs": 1000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 35
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.0706618962432916
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.09660107334525939
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.11449016100178891
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.13416815742397137
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.1556350626118068
+            },
+            {
+              "timeMs": 1000,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1556350626118068
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1000,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 15.605
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2448.66,
+        "tokens": {
+          "input_tokens": 1411,
+          "output_tokens": 113,
+          "total_tokens": 1524
+        },
+        "validationMs": 15.605,
+        "cumulativeMs": 2466.8,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL",
+        "search": {
+          "state": "FOUND",
+          "tested": 10,
+          "passed": 2,
+          "timeLimited": false,
+          "elapsedMs": 87.04,
+          "best": [
+            {
+              "pattern": {
+                "version": 1,
+                "name": "직선과 부채꼴 겹침 공격 패턴",
+                "attacks": [
+                  {
+                    "type": "line",
+                    "startMs": 0,
+                    "warningMs": 350,
+                    "durationMs": 800,
+                    "damage": 15,
+                    "x": 400,
+                    "y": 130,
+                    "length": 300,
+                    "width": 100,
+                    "direction": 0
+                  },
+                  {
+                    "type": "sector",
+                    "startMs": 0,
+                    "warningMs": 500,
+                    "durationMs": 500,
+                    "damage": 20,
+                    "x": 400,
+                    "y": 130,
+                    "radius": 200,
+                    "direction": 90,
+                    "angle": 90
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 1,
+                  "field": "warningMs",
+                  "before": 200,
+                  "after": 350
+                }
+              ],
+              "cost": 0.428571,
+              "status": "PASS",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [],
+              "last": {
+                "timeMs": 1150,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.18246869409660108
+              }
+            },
+            {
+              "pattern": {
+                "version": 1,
+                "name": "직선과 부채꼴 겹침 공격 패턴",
+                "attacks": [
+                  {
+                    "type": "line",
+                    "startMs": 0,
+                    "warningMs": 640,
+                    "durationMs": 800,
+                    "damage": 15,
+                    "x": 400,
+                    "y": 130,
+                    "length": 300,
+                    "width": 100,
+                    "direction": 0
+                  },
+                  {
+                    "type": "sector",
+                    "startMs": 0,
+                    "warningMs": 500,
+                    "durationMs": 500,
+                    "damage": 20,
+                    "x": 400,
+                    "y": 130,
+                    "radius": 200,
+                    "direction": 90,
+                    "angle": 90
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 1,
+                  "field": "warningMs",
+                  "before": 200,
+                  "after": 640
+                }
+              ],
+              "cost": 0.6875,
+              "status": "PASS",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [],
+              "last": {
+                "timeMs": 1440,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.35330948121645794
+              }
+            },
+            {
+              "pattern": {
+                "version": 1,
+                "name": "직선과 부채꼴 겹침 공격 패턴",
+                "attacks": [
+                  {
+                    "type": "line",
+                    "startMs": 0,
+                    "warningMs": 200,
+                    "durationMs": 640,
+                    "damage": 15,
+                    "x": 400,
+                    "y": 130,
+                    "length": 300,
+                    "width": 100,
+                    "direction": 0
+                  },
+                  {
+                    "type": "sector",
+                    "startMs": 0,
+                    "warningMs": 500,
+                    "durationMs": 500,
+                    "damage": 20,
+                    "x": 400,
+                    "y": 130,
+                    "radius": 200,
+                    "direction": 90,
+                    "angle": 90
+                  }
+                ]
+              },
+              "changes": [
+                {
+                  "attackId": 1,
+                  "field": "durationMs",
+                  "before": 800,
+                  "after": 640
+                }
+              ],
+              "cost": 0.2,
+              "status": "FAIL",
+              "requirements": "PASS",
+              "failureTimeMs": null,
+              "issues": [
+                "WARNING"
+              ],
+              "last": {
+                "timeMs": 1000,
+                "safeRatio": 1.0,
+                "reachableRatio": 0.1556350626118068
+              }
+            }
+          ]
+        },
+        "cumulativeMsWithSearch": 2557.84
+      },
+      {
+        "attempt": 1,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "직선과 부채꼴 겹침 공격 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 800,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "length": 300,
+              "width": 100,
+              "direction": 0
+            },
+            {
+              "type": "sector",
+              "startMs": 0,
+              "warningMs": 500,
+              "durationMs": 500,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "radius": 200,
+              "direction": 90,
+              "angle": 90
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "직선과 부채꼴 겹침 공격 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 350,
+              "durationMs": 800,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "length": 300,
+              "width": 100,
+              "direction": 0
+            },
+            {
+              "type": "sector",
+              "startMs": 0,
+              "warningMs": 500,
+              "durationMs": 500,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "radius": 200,
+              "direction": 90,
+              "angle": 90
+            }
+          ]
+        },
+        "validation": {
+          "status": "PASS",
+          "difficulty": "hard",
+          "static": {
+            "status": "PASS",
+            "overlaps": [
+              {
+                "startMs": 500,
+                "endMs": 1000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 35
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [],
+          "issues": [],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.0706618962432916
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.09660107334525939
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.11449016100178891
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.13416815742397137
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.1556350626118068
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.18246869409660108
+            },
+            {
+              "timeMs": 1150,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.18246869409660108
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1150,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 15.237
+        },
+        "changes": [
+          {
+            "attackId": 1,
+            "field": "warningMs",
+            "before": 200,
+            "after": 350
+          }
+        ],
+        "explanation": "직선 공격의 예고 시간을 350ms로 늘려 최소 1ms 이상의 피해 구간 겹침을 확보했습니다.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "sector": 1
+            },
+            "damage": 35,
+            "durationMs": 1000
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "sector": 1
+            },
+            "damage": 35,
+            "durationMs": 1150
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 150,
+            "types": {
+              "line": 0,
+              "sector": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 2809.42,
+        "tokens": {
+          "input_tokens": 3204,
+          "output_tokens": 148,
+          "total_tokens": 3352
+        },
+        "validationMs": 15.237,
+        "cumulativeMs": 5384.78,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "PASS"
+      }
+    ]
+  },
+  "A": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "직선과 부채꼴 겹침 공격 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 800,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "length": 300,
+              "width": 100,
+              "direction": 0
+            },
+            {
+              "type": "sector",
+              "startMs": 0,
+              "warningMs": 500,
+              "durationMs": 500,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "radius": 200,
+              "direction": 90,
+              "angle": 90
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 500,
+                "endMs": 1000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 35
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.0706618962432916
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.09660107334525939
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.11449016100178891
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.13416815742397137
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.1556350626118068
+            },
+            {
+              "timeMs": 1000,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1556350626118068
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1000,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 15.605
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2448.66,
+        "tokens": {
+          "input_tokens": 1411,
+          "output_tokens": 113,
+          "total_tokens": 1524
+        },
+        "validationMs": 15.605,
+        "cumulativeMs": 2466.8,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL"
+      }
+    ],
+    "initial": {
+      "version": 1,
+      "name": "직선과 부채꼴 겹침 공격 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 200,
+          "durationMs": 800,
+          "damage": 15,
+          "x": 400,
+          "y": 130,
+          "length": 300,
+          "width": 100,
+          "direction": 0
+        },
+        {
+          "type": "sector",
+          "startMs": 0,
+          "warningMs": 500,
+          "durationMs": 500,
+          "damage": 20,
+          "x": 400,
+          "y": 130,
+          "radius": 200,
+          "direction": 90,
+          "angle": 90
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "직선과 부채꼴 겹침 공격 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 200,
+          "durationMs": 800,
+          "damage": 15,
+          "x": 400,
+          "y": 130,
+          "length": 300,
+          "width": 100,
+          "direction": 0
+        },
+        {
+          "type": "sector",
+          "startMs": 0,
+          "warningMs": 500,
+          "durationMs": 500,
+          "damage": 20,
+          "x": 400,
+          "y": 130,
+          "radius": 200,
+          "direction": 90,
+          "angle": 90
+        }
+      ]
+    },
+    "status": "FAIL",
+    "reason": "FAIL",
+    "elapsedMs": 2466.8,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "source": "openai"
+  },
+  "updated": "2026-12-19T17:03:44.258726+00:00",
+  "B": {
+    "state": "FAILED",
+    "reason": "REPAIR_LIMIT",
+    "status": "FAIL",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 2,
+        "timing": "overlap",
+        "overlapMs": 1,
+        "attacks": [
+          {
+            "type": "line",
+            "width": 100
+          },
+          {
+            "type": "sector",
+            "direction": 90
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": []
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "FAIL",
+      "elapsedMs": 2466.8,
+      "tokens": {
+        "input_tokens": 1411,
+        "output_tokens": 113,
+        "total_tokens": 1524
+      },
+      "validationMs": 15.605,
+      "attempt": 0
+    },
+    "difficulty": "hard",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "직선과 부채꼴 겹침 공격 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 200,
+          "durationMs": 800,
+          "damage": 15,
+          "x": 400,
+          "y": 130,
+          "length": 300,
+          "width": 100,
+          "direction": 0
+        },
+        {
+          "type": "sector",
+          "startMs": 0,
+          "warningMs": 500,
+          "durationMs": 500,
+          "damage": 20,
+          "x": 400,
+          "y": 130,
+          "radius": 200,
+          "direction": 90,
+          "angle": 90
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "직선과 부채꼴 겹침 공격 패턴",
+      "attacks": [
+        {
+          "type": "line",
+          "startMs": 0,
+          "warningMs": 301,
+          "durationMs": 699,
+          "damage": 15,
+          "x": 400,
+          "y": 130,
+          "length": 300,
+          "width": 100,
+          "direction": 0
+        },
+        {
+          "type": "sector",
+          "startMs": 300,
+          "warningMs": 500,
+          "durationMs": 500,
+          "damage": 20,
+          "x": 400,
+          "y": 130,
+          "radius": 200,
+          "direction": 90,
+          "angle": 90
+        }
+      ]
+    },
+    "generationCount": 1,
+    "repairCount": 3,
+    "llmCalls": 4,
+    "elapsedMs": 11011.09,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "직선과 부채꼴 겹침 공격 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 800,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "length": 300,
+              "width": 100,
+              "direction": 0
+            },
+            {
+              "type": "sector",
+              "startMs": 0,
+              "warningMs": 500,
+              "durationMs": 500,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "radius": 200,
+              "direction": 90,
+              "angle": 90
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 500,
+                "endMs": 1000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 35
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.0706618962432916
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.09660107334525939
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.11449016100178891
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.13416815742397137
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.1556350626118068
+            },
+            {
+              "timeMs": 1000,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.1556350626118068
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1000,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 15.605
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": null,
+        "llmMs": 2448.66,
+        "tokens": {
+          "input_tokens": 1411,
+          "output_tokens": 113,
+          "total_tokens": 1524
+        },
+        "validationMs": 15.605,
+        "cumulativeMs": 2466.8,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "status": "FAIL"
+      },
+      {
+        "attempt": 1,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "직선과 부채꼴 겹침 공격 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 200,
+              "durationMs": 800,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "length": 300,
+              "width": 100,
+              "direction": 0
+            },
+            {
+              "type": "sector",
+              "startMs": 0,
+              "warningMs": 500,
+              "durationMs": 500,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "radius": 200,
+              "direction": 90,
+              "angle": 90
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "직선과 부채꼴 겹침 공격 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 300,
+              "durationMs": 700,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "length": 300,
+              "width": 100,
+              "direction": 0
+            },
+            {
+              "type": "sector",
+              "startMs": 200,
+              "warningMs": 500,
+              "durationMs": 500,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "radius": 200,
+              "direction": 90,
+              "angle": 90
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 700,
+                "endMs": 1000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 35
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.11449016100178891
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.13416815742397137
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.1556350626118068
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.18246869409660108
+            },
+            {
+              "timeMs": 1200,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.2110912343470483
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 11.331
+        },
+        "changes": [
+          {
+            "attackId": 1,
+            "field": "durationMs",
+            "before": 800,
+            "after": 700
+          },
+          {
+            "attackId": 1,
+            "field": "warningMs",
+            "before": 200,
+            "after": 300
+          },
+          {
+            "attackId": 2,
+            "field": "startMs",
+            "before": 0,
+            "after": 200
+          }
+        ],
+        "explanation": "첫 번째 직선 공격 예고 시간을 300ms로 늘려 두 공격 발동 시간이 500ms에 겹치도록 조정했습니다. 두 공격 모두 500ms간 발동해 최소 1ms 피해 시간 겹침을 보장합니다.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "sector": 1
+            },
+            "damage": 35,
+            "durationMs": 1000
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "sector": 1
+            },
+            "damage": 35,
+            "durationMs": 1200
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 200,
+            "types": {
+              "line": 0,
+              "sector": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 2845.48,
+        "tokens": {
+          "input_tokens": 1828,
+          "output_tokens": 175,
+          "total_tokens": 2003
+        },
+        "validationMs": 11.331,
+        "cumulativeMs": 5325.81,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "FAIL"
+      },
+      {
+        "attempt": 2,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "직선과 부채꼴 겹침 공격 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 300,
+              "durationMs": 700,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "length": 300,
+              "width": 100,
+              "direction": 0
+            },
+            {
+              "type": "sector",
+              "startMs": 200,
+              "warningMs": 500,
+              "durationMs": 500,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "radius": 200,
+              "direction": 90,
+              "angle": 90
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "직선과 부채꼴 겹침 공격 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 300,
+              "durationMs": 700,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "length": 300,
+              "width": 100,
+              "direction": 0
+            },
+            {
+              "type": "sector",
+              "startMs": 299,
+              "warningMs": 500,
+              "durationMs": 500,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "radius": 200,
+              "direction": 90,
+              "angle": 90
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 799,
+                "endMs": 1000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 35
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.1449016100178891
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.1806797853309481
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.21556350626118068
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.26028622540250446
+            },
+            {
+              "timeMs": 1299,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.3067978533094812
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1299,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 15.495
+        },
+        "changes": [
+          {
+            "attackId": 2,
+            "field": "startMs",
+            "before": 200,
+            "after": 299
+          }
+        ],
+        "explanation": "부채꼴 공격 시작 시간을 299ms로 앞당겨 직선 공격 발동 후 1ms 이상 피해 구간이 겹치도록 조정함.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "sector": 1
+            },
+            "damage": 35,
+            "durationMs": 1000
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "sector": 1
+            },
+            "damage": 35,
+            "durationMs": 1299
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 299,
+            "types": {
+              "line": 0,
+              "sector": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 2808.63,
+        "tokens": {
+          "input_tokens": 1983,
+          "output_tokens": 156,
+          "total_tokens": 2139
+        },
+        "validationMs": 15.495,
+        "cumulativeMs": 8156.58,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": false,
+        "status": "FAIL"
+      },
+      {
+        "attempt": 3,
+        "stage": "REPAIRING",
+        "source": "openai",
+        "before": {
+          "version": 1,
+          "name": "직선과 부채꼴 겹침 공격 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 300,
+              "durationMs": 700,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "length": 300,
+              "width": 100,
+              "direction": 0
+            },
+            {
+              "type": "sector",
+              "startMs": 299,
+              "warningMs": 500,
+              "durationMs": 500,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "radius": 200,
+              "direction": 90,
+              "angle": 90
+            }
+          ]
+        },
+        "after": {
+          "version": 1,
+          "name": "직선과 부채꼴 겹침 공격 패턴",
+          "attacks": [
+            {
+              "type": "line",
+              "startMs": 0,
+              "warningMs": 301,
+              "durationMs": 699,
+              "damage": 15,
+              "x": 400,
+              "y": 130,
+              "length": 300,
+              "width": 100,
+              "direction": 0
+            },
+            {
+              "type": "sector",
+              "startMs": 300,
+              "warningMs": 500,
+              "durationMs": 500,
+              "damage": 20,
+              "x": 400,
+              "y": 130,
+              "radius": 200,
+              "direction": 90,
+              "angle": 90
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [
+              {
+                "startMs": 800,
+                "endMs": 1000,
+                "attackIds": [
+                  1,
+                  2
+                ],
+                "potentialDamage": 35
+              }
+            ],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 0.8872987477638641,
+              "reachableRatio": 0.18783542039355994
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.1449016100178891
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.7906976744186046,
+              "reachableRatio": 0.1806797853309481
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.21556350626118068
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.8944543828264758,
+              "reachableRatio": 0.26028622540250446
+            },
+            {
+              "timeMs": 1300,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.3067978533094812
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1300,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 14.238
+        },
+        "changes": [
+          {
+            "attackId": 1,
+            "field": "durationMs",
+            "before": 700,
+            "after": 699
+          },
+          {
+            "attackId": 1,
+            "field": "warningMs",
+            "before": 300,
+            "after": 301
+          },
+          {
+            "attackId": 2,
+            "field": "startMs",
+            "before": 299,
+            "after": 300
+          }
+        ],
+        "explanation": "직선 공격 예고 시간을 301ms로 조정하고 부채꼴 공격 시작 시간을 300ms로 하여 발동 시점과 피해 지속 시간이 1ms 이상 겹치도록 수정함.",
+        "intent": {
+          "before": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "sector": 1
+            },
+            "damage": 35,
+            "durationMs": 1000
+          },
+          "after": {
+            "count": 2,
+            "types": {
+              "line": 1,
+              "sector": 1
+            },
+            "damage": 35,
+            "durationMs": 1300
+          },
+          "delta": {
+            "count": 0,
+            "damage": 0,
+            "durationMs": 300,
+            "types": {
+              "line": 0,
+              "sector": 0
+            }
+          },
+          "preserved": true,
+          "reasons": []
+        },
+        "rejection": null,
+        "llmMs": 2828.46,
+        "tokens": {
+          "input_tokens": 2138,
+          "output_tokens": 165,
+          "total_tokens": 2303
+        },
+        "validationMs": 14.238,
+        "cumulativeMs": 11005.7,
+        "requirements": {
+          "status": "PASS",
+          "violations": []
+        },
+        "stagnant": true,
+        "status": "FAIL"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2066 @@
+{
+  "id": "H04",
+  "difficulty": "hard",
+  "group": "general",
+  "D": {
+    "state": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "status": "UNKNOWN",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 3,
+        "timing": "sequence",
+        "attacks": [
+          {
+            "type": "sector",
+            "radius": 110
+          },
+          {
+            "type": "circle"
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": [
+        "공격별 유형 대응 불명확"
+      ]
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "UNKNOWN",
+      "elapsedMs": 2706.44,
+      "tokens": {
+        "input_tokens": 1404,
+        "output_tokens": 149,
+        "total_tokens": 1553
+      },
+      "validationMs": 68.677,
+      "attempt": 0
+    },
+    "difficulty": "hard",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "반경 110 부채꼴과 순차 원 공격 하드 패턴",
+      "attacks": [
+        {
+          "type": "sector",
+          "startMs": 0,
+          "warningMs": 300,
+          "durationMs": 1200,
+          "damage": 40,
+          "x": 400,
+          "y": 130,
+          "radius": 110,
+          "direction": 90,
+          "angle": 60
+        },
+        {
+          "type": "circle",
+          "startMs": 1500,
+          "warningMs": 300,
+          "durationMs": 1200,
+          "damage": 50,
+          "x": 400,
+          "y": 130,
+          "radius": 110
+        },
+        {
+          "type": "circle",
+          "startMs": 3000,
+          "warningMs": 300,
+          "durationMs": 1200,
+          "damage": 60,
+          "x": 400,
+          "y": 130,
+          "radius": 110
+        }
+      ]
+    },
+    "final": null,
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 2710.18,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "반경 110 부채꼴과 순차 원 공격 하드 패턴",
+          "attacks": [
+            {
+              "type": "sector",
+              "startMs": 0,
+              "warningMs": 300,
+              "durationMs": 1200,
+              "damage": 40,
+              "x": 400,
+              "y": 130,
+              "radius": 110,
+              "direction": 90,
+              "angle": 60
+            },
+            {
+              "type": "circle",
+              "startMs": 1500,
+              "warningMs": 300,
+              "durationMs": 1200,
+              "damage": 50,
+              "x": 400,
+              "y": 130,
+              "radius": 110
+            },
+            {
+              "type": "circle",
+              "startMs": 3000,
+              "warningMs": 300,
+              "durationMs": 1200,
+              "damage": 60,
+              "x": 400,
+              "y": 130,
+              "radius": 110
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2,
+            3
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 1500,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                3
+              ],
+              "timeMs": 3000,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                3
+              ],
+              "timeMs": 3300,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 50 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.1815742397137746
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.21556350626118068
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.2549194991055456
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.29785330948121647
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.34615384615384615
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.39803220035778175
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.4552772808586762
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.516994633273703
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.6028622540250447
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.6788908765652951
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.6377459749552773
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.7057245080500895
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.7790697674418605
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8273703041144902
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9141323792486583
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4500,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8738819320214669
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4290,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4400,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4500,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 68.677
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 2635.62,
+        "tokens": {
+          "input_tokens": 1404,
+          "output_tokens": 149,
+          "total_tokens": 1553
+        },
+        "validationMs": 68.677,
+        "cumulativeMs": 2706.44,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": []
+        },
+        "status": "UNKNOWN"
+      }
+    ]
+  },
+  "A": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "반경 110 부채꼴과 순차 원 공격 하드 패턴",
+          "attacks": [
+            {
+              "type": "sector",
+              "startMs": 0,
+              "warningMs": 300,
+              "durationMs": 1200,
+              "damage": 40,
+              "x": 400,
+              "y": 130,
+              "radius": 110,
+              "direction": 90,
+              "angle": 60
+            },
+            {
+              "type": "circle",
+              "startMs": 1500,
+              "warningMs": 300,
+              "durationMs": 1200,
+              "damage": 50,
+              "x": 400,
+              "y": 130,
+              "radius": 110
+            },
+            {
+              "type": "circle",
+              "startMs": 3000,
+              "warningMs": 300,
+              "durationMs": 1200,
+              "damage": 60,
+              "x": 400,
+              "y": 130,
+              "radius": 110
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2,
+            3
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 1500,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                3
+              ],
+              "timeMs": 3000,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                3
+              ],
+              "timeMs": 3300,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 50 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.1815742397137746
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.21556350626118068
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.2549194991055456
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.29785330948121647
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.34615384615384615
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.39803220035778175
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.4552772808586762
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.516994633273703
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.6028622540250447
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.6788908765652951
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.6377459749552773
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.7057245080500895
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.7790697674418605
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8273703041144902
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9141323792486583
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4500,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8738819320214669
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4290,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4400,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4500,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 68.677
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 2635.62,
+        "tokens": {
+          "input_tokens": 1404,
+          "output_tokens": 149,
+          "total_tokens": 1553
+        },
+        "validationMs": 68.677,
+        "cumulativeMs": 2706.44,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": []
+        },
+        "status": "UNKNOWN"
+      }
+    ],
+    "initial": {
+      "version": 1,
+      "name": "반경 110 부채꼴과 순차 원 공격 하드 패턴",
+      "attacks": [
+        {
+          "type": "sector",
+          "startMs": 0,
+          "warningMs": 300,
+          "durationMs": 1200,
+          "damage": 40,
+          "x": 400,
+          "y": 130,
+          "radius": 110,
+          "direction": 90,
+          "angle": 60
+        },
+        {
+          "type": "circle",
+          "startMs": 1500,
+          "warningMs": 300,
+          "durationMs": 1200,
+          "damage": 50,
+          "x": 400,
+          "y": 130,
+          "radius": 110
+        },
+        {
+          "type": "circle",
+          "startMs": 3000,
+          "warningMs": 300,
+          "durationMs": 1200,
+          "damage": 60,
+          "x": 400,
+          "y": 130,
+          "radius": 110
+        }
+      ]
+    },
+    "final": {
+      "version": 1,
+      "name": "반경 110 부채꼴과 순차 원 공격 하드 패턴",
+      "attacks": [
+        {
+          "type": "sector",
+          "startMs": 0,
+          "warningMs": 300,
+          "durationMs": 1200,
+          "damage": 40,
+          "x": 400,
+          "y": 130,
+          "radius": 110,
+          "direction": 90,
+          "angle": 60
+        },
+        {
+          "type": "circle",
+          "startMs": 1500,
+          "warningMs": 300,
+          "durationMs": 1200,
+          "damage": 50,
+          "x": 400,
+          "y": 130,
+          "radius": 110
+        },
+        {
+          "type": "circle",
+          "startMs": 3000,
+          "warningMs": 300,
+          "durationMs": 1200,
+          "damage": 60,
+          "x": 400,
+          "y": 130,
+          "radius": 110
+        }
+      ]
+    },
+    "status": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "elapsedMs": 2706.44,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "source": "openai"
+  },
+  "updated": "2026-12-19T17:03:44.268082+00:00",
+  "B": {
+    "state": "UNKNOWN",
+    "reason": "UNCERTAIN",
+    "status": "UNKNOWN",
+    "source": "openai",
+    "mode": "agent",
+    "strategy": "v2",
+    "constraints": {
+      "required": {
+        "count": 3,
+        "timing": "sequence",
+        "attacks": [
+          {
+            "type": "sector",
+            "radius": 110
+          },
+          {
+            "type": "circle"
+          }
+        ]
+      },
+      "adjustable": [],
+      "preferences": [],
+      "unknown": [
+        "공격별 유형 대응 불명확"
+      ]
+    },
+    "conflict": null,
+    "baseline": {
+      "status": "UNKNOWN",
+      "elapsedMs": 2706.44,
+      "tokens": {
+        "input_tokens": 1404,
+        "output_tokens": 149,
+        "total_tokens": 1553
+      },
+      "validationMs": 68.677,
+      "attempt": 0
+    },
+    "difficulty": "hard",
+    "model": "gpt-4.1-mini",
+    "initial": {
+      "version": 1,
+      "name": "반경 110 부채꼴과 순차 원 공격 하드 패턴",
+      "attacks": [
+        {
+          "type": "sector",
+          "startMs": 0,
+          "warningMs": 300,
+          "durationMs": 1200,
+          "damage": 40,
+          "x": 400,
+          "y": 130,
+          "radius": 110,
+          "direction": 90,
+          "angle": 60
+        },
+        {
+          "type": "circle",
+          "startMs": 1500,
+          "warningMs": 300,
+          "durationMs": 1200,
+          "damage": 50,
+          "x": 400,
+          "y": 130,
+          "radius": 110
+        },
+        {
+          "type": "circle",
+          "startMs": 3000,
+          "warningMs": 300,
+          "durationMs": 1200,
+          "damage": 60,
+          "x": 400,
+          "y": 130,
+          "radius": 110
+        }
+      ]
+    },
+    "final": null,
+    "generationCount": 1,
+    "repairCount": 0,
+    "llmCalls": 1,
+    "elapsedMs": 2706.8,
+    "attempts": [
+      {
+        "attempt": 0,
+        "stage": "GENERATING",
+        "source": "openai",
+        "before": null,
+        "after": {
+          "version": 1,
+          "name": "반경 110 부채꼴과 순차 원 공격 하드 패턴",
+          "attacks": [
+            {
+              "type": "sector",
+              "startMs": 0,
+              "warningMs": 300,
+              "durationMs": 1200,
+              "damage": 40,
+              "x": 400,
+              "y": 130,
+              "radius": 110,
+              "direction": 90,
+              "angle": 60
+            },
+            {
+              "type": "circle",
+              "startMs": 1500,
+              "warningMs": 300,
+              "durationMs": 1200,
+              "damage": 50,
+              "x": 400,
+              "y": 130,
+              "radius": 110
+            },
+            {
+              "type": "circle",
+              "startMs": 3000,
+              "warningMs": 300,
+              "durationMs": 1200,
+              "damage": 60,
+              "x": 400,
+              "y": 130,
+              "radius": 110
+            }
+          ]
+        },
+        "validation": {
+          "status": "FAIL",
+          "difficulty": "hard",
+          "static": {
+            "status": "FAIL",
+            "overlaps": [],
+            "rules": {
+              "min_warning": 350,
+              "max_damage": 50,
+              "max_active_ms": 5000,
+              "max_simultaneous": 5,
+              "max_burst": 85
+            }
+          },
+          "pathExists": true,
+          "failureTimeMs": null,
+          "attackIds": [
+            1,
+            2,
+            3
+          ],
+          "issues": [
+            {
+              "code": "WARNING",
+              "attackIds": [
+                1
+              ],
+              "timeMs": 0,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                2
+              ],
+              "timeMs": 1500,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "WARNING",
+              "attackIds": [
+                3
+              ],
+              "timeMs": 3000,
+              "message": "예고 시간 부족",
+              "suggestion": "350ms 이상 확보하세요.",
+              "field": "warningMs",
+              "severity": "FAIL"
+            },
+            {
+              "code": "DAMAGE",
+              "attackIds": [
+                3
+              ],
+              "timeMs": 3300,
+              "message": "단일 피해 과다",
+              "suggestion": "피해를 50 이하로 줄이세요.",
+              "field": "damage",
+              "severity": "FAIL"
+            }
+          ],
+          "samples": [
+            {
+              "timeMs": 0,
+              "safeRatio": 1,
+              "reachableRatio": 0.0008944543828264759
+            },
+            {
+              "timeMs": 110,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.008050089445438283
+            },
+            {
+              "timeMs": 220,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.022361359570661897
+            },
+            {
+              "timeMs": 330,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.04382826475849732
+            },
+            {
+              "timeMs": 440,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.07245080500894455
+            },
+            {
+              "timeMs": 550,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.10822898032200358
+            },
+            {
+              "timeMs": 660,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.1511627906976744
+            },
+            {
+              "timeMs": 770,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.1815742397137746
+            },
+            {
+              "timeMs": 880,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.21556350626118068
+            },
+            {
+              "timeMs": 990,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.2549194991055456
+            },
+            {
+              "timeMs": 1100,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.29785330948121647
+            },
+            {
+              "timeMs": 1210,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.34615384615384615
+            },
+            {
+              "timeMs": 1320,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.39803220035778175
+            },
+            {
+              "timeMs": 1430,
+              "safeRatio": 0.9722719141323792,
+              "reachableRatio": 0.4552772808586762
+            },
+            {
+              "timeMs": 1540,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.516994633273703
+            },
+            {
+              "timeMs": 1650,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.6028622540250447
+            },
+            {
+              "timeMs": 1760,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.6788908765652951
+            },
+            {
+              "timeMs": 1870,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.6377459749552773
+            },
+            {
+              "timeMs": 1980,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.7057245080500895
+            },
+            {
+              "timeMs": 2090,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.7790697674418605
+            },
+            {
+              "timeMs": 2200,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8273703041144902
+            },
+            {
+              "timeMs": 2310,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2420,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2530,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2640,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2750,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2860,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 2970,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3080,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3190,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.9141323792486583
+            },
+            {
+              "timeMs": 3300,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3410,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3520,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3630,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3740,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3850,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 3960,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4070,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4180,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4290,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4400,
+              "safeRatio": 0.8738819320214669,
+              "reachableRatio": 0.8738819320214669
+            },
+            {
+              "timeMs": 4500,
+              "safeRatio": 1.0,
+              "reachableRatio": 0.8738819320214669
+            }
+          ],
+          "path": [
+            {
+              "timeMs": 0,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 110,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 220,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 330,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 440,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 550,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 660,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 770,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 880,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 990,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1100,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1210,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1320,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1430,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1540,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1650,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1760,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1870,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 1980,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2090,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2200,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2310,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2420,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2530,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2640,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2750,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2860,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 2970,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3080,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3190,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3300,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3410,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3520,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3630,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3740,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3850,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 3960,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4070,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4180,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4290,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4400,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            },
+            {
+              "timeMs": 4500,
+              "x": 400,
+              "y": 360,
+              "holdMs": 0
+            }
+          ],
+          "gridPx": 18,
+          "stepMs": 110,
+          "collisionStepMs": 1,
+          "cellCount": 1118,
+          "elapsedMs": 68.677
+        },
+        "changes": [],
+        "explanation": null,
+        "intent": null,
+        "rejection": "UNCERTAIN",
+        "llmMs": 2635.62,
+        "tokens": {
+          "input_tokens": 1404,
+          "output_tokens": 149,
+          "total_tokens": 1553
+        },
+        "validationMs": 68.677,
+        "cumulativeMs": 2706.44,
+        "requirements": {
+          "status": "UNKNOWN",
+          "violations": []
+        },
+        "status": "UNKNOWN"
+      }
+    ]
+  }
+}
